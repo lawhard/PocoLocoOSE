@@ -3,5 +3,5 @@
 <header><a href="./">← Catalog</a><h1>Photo index</h1><button onclick="print()">Print</button></header>
 <main></main>
 <footer>Poco Loco Ranch · Dec 13, 2026 · Prices shown for the minimum order, before freight and tax. Custom examples show the supplier’s sample art.</footer>
-<script src="catalog.js?v=3"></script>
+<script src="catalog.js?v=4"></script>
 <script>for(const x of stock){const a=document.createElement('a'),img=new Image(),s=document.createElement('span'),sub=document.createElement('small');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';if(x.sourceImage)img.onerror=()=>{img.onerror=null;img.src=x.sourceImage};img.src=x.image;img.alt=x.name;img.id=x.id;s.textContent=x.seller;sub.textContent='$'+(x.price*x.min).toFixed(2)+' for '+x.min*x.pack;a.append(img,x.name,s,sub);document.querySelector('main').append(a)}</script></html>

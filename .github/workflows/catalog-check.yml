@@ -6,6 +6,9 @@ on:
       - ranch.css
       - ranch.js
       - catalog.js
+      - photos.html
+      - assets/supply/**
+      - assets/img/**
       - tests/smoke.cjs
       - .github/workflows/catalog-check.yml
 permissions:
