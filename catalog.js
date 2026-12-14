@@ -7,7 +7,7 @@ const stock = [
     "pack": 6,
     "min": 1,
     "url": "https://storageworks.us/products/storageworks-wooden-hangers-10-pack-extra-wide-shoulder-wood-coat-hanger-for-coats-shirts-jackets-pants-suits-walnut-color",
-    "image": "https://storageworks.us/cdn/shop/files/SW2107AMQ6-StorageWorksHanger-01.png?v=1785749553&width=800",
+    "image": "assets/supply/c0.jpg",
     "method": "Laser",
     "mark": "Test the finish on one piece, then center the seal under the hook.",
     "spec": "17½ in · 2¼ in shoulders · Hardwood",
@@ -18,7 +18,8 @@ const stock = [
     "room": "Closet",
     "want": 24,
     "pick": true,
-    "unit": "hanger"
+    "unit": "hanger",
+    "sourceImage": "https://storageworks.us/cdn/shop/files/SW2107AMQ6-StorageWorksHanger-01.png?v=1785749553&width=800"
   },
   {
     "group": "Throws",
@@ -50,7 +51,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.everythingkitchens.com/martinez-pottery-hand-turned-stoneware-coffee-mug-natural.html",
-    "image": "https://cdn.everythingkitchens.com/media/catalog/product/cache/1e92cb92f6cdc27d285ff0da8b2b8583/m/a/martinez-pottery_0000_mug.jpg",
+    "image": "assets/supply/t10.webp",
     "method": "UV DTF",
     "mark": "Apply a small seal low on the outside, away from the rim. Hand-wash decorated mugs.",
     "spec": "12 oz · Natural glaze · Stoneware",
@@ -61,7 +62,8 @@ const stock = [
     "room": "Bar & table",
     "want": 16,
     "pick": true,
-    "unit": "mug"
+    "unit": "mug",
+    "sourceImage": "https://cdn.everythingkitchens.com/media/catalog/product/cache/1e92cb92f6cdc27d285ff0da8b2b8583/m/a/martinez-pottery_0000_mug.jpg"
   },
   {
     "group": "Valet trays",
@@ -71,7 +73,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://cutblanks.com/products/bridle-leather-vallet-tray",
-    "image": "https://cutblanks.com/cdn/shop/files/IMG_2213.jpg?v=1703893727&width=1445",
+    "image": "assets/supply/x0.jpg",
     "method": "Stamp",
     "mark": "Open the snaps and press the seal into the center using a heated die. Test the finish first.",
     "spec": "6 in square base · Bridle leather · Chrome snaps",
@@ -83,7 +85,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "tray",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cutblanks.com/cdn/shop/files/IMG_2213.jpg?v=1703893727&width=1445"
   },
   {
     "group": "Pens",
@@ -93,7 +96,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://laserlabcustom.com/products/pen-gold-finish-with-brass-barrel-ballpoint-with-grip-black?variant=44290645426373",
-    "image": "https://american-trophies.com/wp-content/uploads/2021/02/LP501A.png",
+    "image": "assets/supply/d0.webp",
     "method": "Supplier",
     "mark": "Send the seal as vector art. Ask for a one-sided proof beside the clip.",
     "spec": "Brass barrel · Gold trim · 5½ in",
@@ -119,7 +122,8 @@ const stock = [
     "want": 5,
     "pick": true,
     "unit": "pen",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://american-trophies.com/wp-content/uploads/2021/02/LP501A.png"
   },
   {
     "group": "Umbrellas",
@@ -129,7 +133,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://paragonsports.com/products/2898_1084445_1",
-    "image": "https://paragonsports.com/cdn/shop/files/59757-2898-9302-BLACK_1.jpg?v=1758217478&width=600",
+    "image": "assets/supply/e7.jpg",
     "method": "Laser",
     "mark": "Test the underside of the wood crook before engraving a small PL at the tip.",
     "spec": "Totes · Black · Auto-open",
@@ -141,7 +145,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "umbrella",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://paragonsports.com/cdn/shop/files/59757-2898-9302-BLACK_1.jpg?v=1758217478&width=600"
   },
   {
     "group": "Boot jacks",
@@ -151,7 +156,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://makersleathersupply.com/products/boot-jack",
-    "image": "https://makersleathersupply.com/cdn/shop/files/rn-image_picker_lib_temp_ff3e7239-2d6c-4ab3-b135-b99fa21144c7.jpg?v=1749005227&width=375",
+    "image": "assets/supply/c5.jpg",
     "method": "Stamp",
     "mark": "Stamp the seal into the loose vegetable-tanned leather before attaching it to the jack.",
     "spec": "Wood base · Precut Texas Oak leather",
@@ -163,7 +168,8 @@ const stock = [
     "want": 2,
     "pick": true,
     "unit": "jack",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://makersleathersupply.com/cdn/shop/files/rn-image_picker_lib_temp_ff3e7239-2d6c-4ab3-b135-b99fa21144c7.jpg?v=1749005227&width=375"
   },
   {
     "group": "Shower dispensers",
@@ -173,7 +179,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.maisonovo.com/products/wall-mounted-soap-dispenser-amber-bronze",
-    "image": "https://www.maisonovo.com/cdn/shop/files/01AmberBronzeWMx3.jpg?v=1763047293&width=2000",
+    "image": "assets/supply/b0.jpg",
     "method": "UV DTF",
     "mark": "Leave the supplied labels off. Apply a cream seal and large product name instead. Check the tile for a smooth mounting surface.",
     "spec": "3 × 16.9 fl oz · Amber PET · Bronze finish",
@@ -185,7 +191,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "trio",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://www.maisonovo.com/cdn/shop/files/01AmberBronzeWMx3.jpg?v=1763047293&width=2000"
   },
   {
     "group": "Coasters",
@@ -195,7 +202,7 @@ const stock = [
     "pack": 4,
     "min": 1,
     "url": "https://makersleathersupply.com/products/round-coasters-set",
-    "image": "https://makersleathersupply.com/cdn/shop/products/roundcoaster.jpg?v=1585154109&width=375",
+    "image": "assets/supply/t4.webp",
     "method": "Stamp",
     "mark": "Press the seal into damp leather, then finish the surface and edges.",
     "spec": "4 in · 6–7 oz vegetable-tanned leather",
@@ -208,7 +215,8 @@ const stock = [
     "pick": true,
     "unit": "coaster",
     "cover": true,
-    "alias": "veg tan blanks"
+    "alias": "veg tan blanks",
+    "sourceImage": "https://makersleathersupply.com/cdn/shop/products/roundcoaster.jpg?v=1585154109&width=375"
   },
   {
     "group": "Totes",
@@ -218,7 +226,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://arjindtftransfers.com/products/canvas-zipper-tote-bag-with-front-pocket",
-    "image": "https://arjindtftransfers.com/cdn/shop/files/heavy-canvas-navy-tote-bag.jpg?v=1792046534&width=1100",
+    "image": "assets/supply/v1.jpg",
     "method": "Embroidery",
     "mark": "Stitch a cream seal in the 5-inch square area on the outer pocket. Keep the pocket lining clear.",
     "spec": "18 × 14 × 4½ in · Heavy canvas · Two zippers",
@@ -230,7 +238,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "tote",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://arjindtftransfers.com/cdn/shop/files/heavy-canvas-navy-tote-bag.jpg?v=1792046534&width=1100"
   },
   {
     "group": "Bottle openers",
@@ -240,7 +249,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://lancasterlasersupply.net/products/wine-corkscrew-bottle-opener-1",
-    "image": "https://cdn11.bigcommerce.com/s-jzu0jcwr1w/images/stencil/500x659/products/334/2185/Light_Wine_Cork_Screw_Bottle_Opener__04300.1753292503.png?c=1",
+    "image": "assets/supply/t0.webp",
     "method": "Laser",
     "mark": "Engrave the PL monogram along the light wood handle.",
     "spec": "Light wood · Corkscrew and bottle opener",
@@ -258,7 +267,8 @@ const stock = [
     "want": 2,
     "pick": true,
     "unit": "opener",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdn11.bigcommerce.com/s-jzu0jcwr1w/images/stencil/500x659/products/334/2185/Light_Wine_Cork_Screw_Bottle_Opener__04300.1753292503.png?c=1"
   },
   {
     "group": "Straw hats",
@@ -268,7 +278,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://rindanddandy.com/product/natural-straw-cowboy-hat/",
-    "image": "https://rindanddandy.com/wp-content/uploads/2026/10/rdp-hat-natural-straw-cowboy.png",
+    "image": "assets/supply/o6.jpg",
     "method": "Patch",
     "mark": "Choose Blank Hat and skip the charm and painting. Tie a stamped leather band around the crown.",
     "spec": "Adjustable S–L · Chin cord",
@@ -280,7 +290,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "hat",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://rindanddandy.com/wp-content/uploads/2026/10/rdp-hat-natural-straw-cowboy.png"
   },
   {
     "group": "Bedside carafes",
@@ -290,7 +301,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.target.com/p/-/A-89779590",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_43e6dac9-ce63-4ab7-8de9-290b0f12b86c?fmt=pjpeg&hei=800&wid=800",
+    "image": "assets/supply/b10.jpg",
     "method": "Laser",
     "mark": "Frost a small seal on the outside of the blue carafe with a glass-compatible engraver. Keep the tumbler plain.",
     "spec": "33 fl oz · Borosilicate glass · Tumbler lid",
@@ -302,7 +313,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "set",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://target.scene7.com/is/image/Target/GUEST_43e6dac9-ce63-4ab7-8de9-290b0f12b86c?fmt=pjpeg&hei=800&wid=800"
   },
   {
     "group": "Postcards",
@@ -312,7 +324,7 @@ const stock = [
     "pack": 25,
     "min": 1,
     "url": "https://www.moo.com/us/postcards/standard/original-standard-matte-coated-on-the-back-only",
-    "image": "https://www.moo.com/us/new/_next/image?q=75&url=https%3A%2F%2Fimages.salsify.com%2Fimage%2Fupload%2Fs--tFoKaUh9--%2Fr3c50uf27pmy5mgt0j3o.jpg&w=1176",
+    "image": "assets/supply/d6.webp",
     "method": "Supplier",
     "mark": "Upload the gate, windmill and Guadalupe pictures as separate designs with the same seal on the writing side.",
     "spec": "4 × 6 in · Original matte · One uncoated side",
@@ -324,7 +336,8 @@ const stock = [
     "want": 25,
     "pick": true,
     "unit": "card",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://www.moo.com/us/new/_next/image?q=75&url=https%3A%2F%2Fimages.salsify.com%2Fimage%2Fupload%2Fs--tFoKaUh9--%2Fr3c50uf27pmy5mgt0j3o.jpg&w=1176"
   },
   {
     "group": "Luggage racks",
@@ -334,7 +347,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.webstaurantstore.com/lancaster-table-seating-walnut-wood-folding-luggage-rack/164LUGRKWAL.html",
-    "image": "https://cdnimg.webstaurantstore.com/images/products/large/755907/2698552.jpg",
+    "image": "assets/supply/r1.jpg",
     "method": "Laser",
     "mark": "Check the finish and engrave a small seal near the top of the outward-facing wooden leg.",
     "spec": "24¾ in wide · Walnut finish · Four black nylon straps",
@@ -346,7 +359,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "rack",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdnimg.webstaurantstore.com/images/products/large/755907/2698552.jpg"
   },
   {
     "group": "Ball markers",
@@ -356,7 +370,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.bacagolfshop.com/product-page/blank-coins-for-ball-markers",
-    "image": "https://static.wixstatic.com/media/4ebe2e_26ec22fcd2db424c8079ecafda61c8e7~mv2.jpg/v1/fit/w_500%2Ch_500%2Cq_90/file.jpg",
+    "image": "assets/supply/o12.jpg",
     "method": "Laser",
     "mark": "Select brass and mark the seal with a metal-capable laser. Use the reverse for the date.",
     "spec": "1¼ in across · ⅛ in thick · Milled blank",
@@ -367,7 +381,8 @@ const stock = [
     "room": "Games & lawn",
     "want": 4,
     "pick": true,
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://static.wixstatic.com/media/4ebe2e_26ec22fcd2db424c8079ecafda61c8e7~mv2.jpg/v1/fit/w_500%2Ch_500%2Cq_90/file.jpg"
   },
   {
     "group": "Boot trays",
@@ -377,7 +392,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://gooddirections.com/products/classic-shoe-tray",
-    "image": "https://gooddirections.com/cdn/shop/products/120VB-4-569559.jpg?v=1712945682&width=1946",
+    "image": "assets/supply/e2.jpg",
     "method": "UV DTF",
     "mark": "Test a small black transfer on the smooth outer lip, away from wet soles.",
     "spec": "34 × 14 in · Powder-coated steel · 120VB",
@@ -387,7 +402,8 @@ const stock = [
     "id": "e2",
     "room": "Entry & porch",
     "want": 2,
-    "pick": true
+    "pick": true,
+    "sourceImage": "https://gooddirections.com/cdn/shop/products/120VB-4-569559.jpg?v=1712945682&width=1946"
   },
   {
     "group": "Cocktail napkins",
@@ -397,7 +413,7 @@ const stock = [
     "pack": 50,
     "min": 1,
     "url": "https://us.mydrap.com/products/cotton-cocktail-napkins?color=english-green&pack=50",
-    "image": "https://us.mydrap.com/_next/image?q=75&url=https%3A%2F%2Fxq0oxrefmdxysxht.public.blob.vercel-storage.com%2Fcatalogue%2Fenglish-green-cotton-cocktail-napkins-50-units%2Fx63elivekih2ioe5ifbx-ldezFFujb8aPJx5ZqzHiuAWkvnyrlN.jpg&w=3840",
+    "image": "assets/supply/t8.jpg",
     "method": "Stamp",
     "mark": "Test a small opaque cream textile stamp in one corner. Wash a sample before the full run.",
     "spec": "4.3 in square · Cotton · Perforated roll",
@@ -409,7 +425,8 @@ const stock = [
     "want": 50,
     "pick": true,
     "unit": "napkin",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://us.mydrap.com/_next/image?q=75&url=https%3A%2F%2Fxq0oxrefmdxysxht.public.blob.vercel-storage.com%2Fcatalogue%2Fenglish-green-cotton-cocktail-napkins-50-units%2Fx63elivekih2ioe5ifbx-ldezFFujb8aPJx5ZqzHiuAWkvnyrlN.jpg&w=3840"
   },
   {
     "group": "Bandanas",
@@ -419,7 +436,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://wholesaleforeveryone.com/product/usa-made-solid-color-bulk-bandanas-100-cotton-125/",
-    "image": "https://wholesaleforeveryone.com/wp-content/uploads/2023/10/BNSS0600_22_3425_0012_Hunter_Green-150x155.webp",
+    "image": "assets/supply/o3.webp",
     "method": "Embroidery",
     "mark": "Stitch a light cream seal near one corner so it shows when folded diagonally.",
     "spec": "22 in square · Cotton · Made in USA",
@@ -430,7 +447,8 @@ const stock = [
     "room": "Pool & river",
     "want": 15,
     "pick": true,
-    "unit": "bandana"
+    "unit": "bandana",
+    "sourceImage": "https://wholesaleforeveryone.com/wp-content/uploads/2023/10/BNSS0600_22_3425_0012_Hunter_Green-150x155.webp"
   },
   {
     "group": "Robes",
@@ -440,7 +458,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://towelhub.com/w/charcoal-waffle-fabric-kimono-bath-robes-brwfk50xcg",
-    "image": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/1011/1775/165093975723725__20298.1792225275.jpg?c=1",
+    "image": "assets/supply/b9.webp",
     "method": "Embroidery",
     "mark": "Stitch the seal above the left pocket in muted gold with a water-soluble topper for the waffle weave.",
     "spec": "220 GSM · 65% cotton · Medium or large",
@@ -457,7 +475,8 @@ const stock = [
     "room": "Bath",
     "want": 4,
     "pick": true,
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/1011/1775/165093975723725__20298.1792225275.jpg?c=1"
   },
   {
     "group": "Cornhole",
@@ -467,7 +486,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.customcorntoss.com/shop/unpainted-cornhole-set",
-    "image": "https://www.customcorntoss.com/_next/image?q=75&url=https%3A%2F%2Fadjoining-bulldog-184.convex.cloud%2Fapi%2Fstorage%2Fd45d9d70-84c2-41b0-9434-f348a86fe751&w=3840",
+    "image": "assets/supply/e9.webp",
     "method": "Stencil",
     "mark": "Stencil the seal onto each unfinished deck, then seal the full surface evenly so bags slide.",
     "spec": "Two 24 × 48 in boards · Eight resin bags",
@@ -479,7 +498,8 @@ const stock = [
     "want": 1,
     "pick": true,
     "unit": "set",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://www.customcorntoss.com/_next/image?q=75&url=https%3A%2F%2Fadjoining-bulldog-184.convex.cloud%2Fapi%2Fstorage%2Fd45d9d70-84c2-41b0-9434-f348a86fe751&w=3840"
   },
   {
     "group": "Guest directories",
@@ -489,7 +509,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://olpr.com/products/italian-leather-hardcover-menu-with-corners-brown",
-    "image": "https://olpr.com/cdn/shop/files/Italian_leather_hard_cover_menu-2.jpg?v=1742402227&width=1445",
+    "image": "assets/supply/d10.jpg",
     "method": "Supplier",
     "mark": "Send the ranch seal as a vector file for engraving at the top center of the front cover.",
     "spec": "Italian leather · Suede lining · Two half-letter inserts",
@@ -501,7 +521,8 @@ const stock = [
     "want": 1,
     "pick": true,
     "unit": "book",
-    "alias": "menu cover"
+    "alias": "menu cover",
+    "sourceImage": "https://olpr.com/cdn/shop/files/Italian_leather_hard_cover_menu-2.jpg?v=1742402227&width=1445"
   },
   {
     "group": "Makeup towels",
@@ -511,7 +532,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://towelhub.com/w/13x13-black-wholesale-bleach-shield-100-cotton-washcloths-wc1313brbk",
-    "image": "https://bleachshield.com/images/towelhub/13x13-black-wholesale-bleach-shield-100-cotton-washcloths-1.webp",
+    "image": "assets/supply/b2.webp",
     "method": "Embroidery",
     "mark": "Stitch a small seal in bleach-resistant thread at one corner. Keep the center soft for faces.",
     "spec": "13 × 13 in · Black cotton terry · 520 GSM",
@@ -523,7 +544,8 @@ const stock = [
     "want": 15,
     "pick": true,
     "unit": "cloth",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://bleachshield.com/images/towelhub/13x13-black-wholesale-bleach-shield-100-cotton-washcloths-1.webp"
   },
   {
     "group": "Glassware",
@@ -533,7 +555,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://www.webstaurantstore.com/acopa-10-oz-rocks-glass-case/5535610.html",
-    "image": "https://cdnimg.webstaurantstore.com/images/products/large/235710/3069629.jpg",
+    "image": "assets/supply/t14.webp",
     "method": "Laser",
     "mark": "Frost a small seal low on the outside using a glass-compatible laser. Test one first.",
     "spec": "Acopa · 10 oz · Clear glass",
@@ -545,7 +567,8 @@ const stock = [
     "want": 16,
     "pick": true,
     "unit": "glass",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cdnimg.webstaurantstore.com/images/products/large/235710/3069629.jpg"
   },
   {
     "group": "Guest trays",
@@ -555,7 +578,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.athome.com/acacia-wood-oval-tray-12x8/125019639.html",
-    "image": "https://static.athome.com/images/w_600,h_600,c_pad,f_auto,fl_lossy,q_auto/v1752582235/p/125019639_E1/acacia-wood-oval-tray-12x8.jpg",
+    "image": "assets/supply/r2.webp",
     "method": "Laser",
     "mark": "Test the finish, then engrave the seal on the outside wall beneath one handle.",
     "spec": "12 × 8 in · Acacia · Integrated handles",
@@ -567,7 +590,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "tray",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://static.athome.com/images/w_600,h_600,c_pad,f_auto,fl_lossy,q_auto/v1752582235/p/125019639_E1/acacia-wood-oval-tray-12x8.jpg"
   },
   {
     "group": "Umbrella stands",
@@ -577,7 +601,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.target.com/p/-/A-89607847",
-    "image": "https://www.umbra.com/cdn/shop/files/lorlm1gdjwdyrs3nvnuu_ca5a1dd5-8699-4fba-81d4-b223a9f7bdf9.webp?v=1776488469&width=1214",
+    "image": "assets/supply/e4.jpg",
     "method": "UV DTF",
     "mark": "Put a small cream seal on the smooth black base facing the door.",
     "spec": "27 in tall · Walnut veneer · Black steel ring",
@@ -588,7 +612,8 @@ const stock = [
     "room": "Entry & porch",
     "want": 1,
     "pick": true,
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://www.umbra.com/cdn/shop/files/lorlm1gdjwdyrs3nvnuu_ca5a1dd5-8699-4fba-81d4-b223a9f7bdf9.webp?v=1776488469&width=1214"
   },
   {
     "group": "Shoehorns",
@@ -598,7 +623,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://musowood.com/products/long-handle-wooden-shoehorn-23-6?variant=55058206359835",
-    "image": "https://musowood.com/cdn/shop/files/walnut_01_main.jpg?v=1796805061&width=1427",
+    "image": "assets/supply/c3.jpg",
     "method": "Laser",
     "mark": "Engrave the back of the handle just below the leather loop.",
     "spec": "23.6 in · Solid black walnut · Leather cord",
@@ -609,7 +634,8 @@ const stock = [
     "room": "Closet",
     "want": 4,
     "pick": true,
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://musowood.com/cdn/shop/files/walnut_01_main.jpg?v=1796805061&width=1427"
   },
   {
     "group": "Key tags",
@@ -619,7 +645,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://cutblanks.com/products/bridle-leather-cow-tag-keychain",
-    "image": "https://cutblanks.com/cdn/shop/files/nqcq0wai.png?v=1703895769&width=1946",
+    "image": "assets/supply/x1.jpg",
     "method": "Stamp",
     "mark": "Press the ranch seal on one side and a room name or equipment number on the reverse.",
     "spec": "2 in wide · 4½ in with split ring · Bridle leather",
@@ -631,7 +657,8 @@ const stock = [
     "want": 4,
     "pick": true,
     "unit": "tag",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cutblanks.com/cdn/shop/files/nqcq0wai.png?v=1703895769&width=1946"
   },
   {
     "group": "Stationery",
@@ -641,7 +668,7 @@ const stock = [
     "pack": 25,
     "min": 1,
     "url": "https://www.jampaper.com/products/cards-stationery-set-a2-envelopes-25-and-a2-cards-25-parchment-natural-item-304624558",
-    "image": "https://www.jampaper.com/cdn/shop/files/304624558-114690.png?v=1776880763&width=492",
+    "image": "assets/supply/d4.jpg",
     "method": "Stamp",
     "mark": "Stamp the seal in dark brown on the envelope flap before inserting the card.",
     "spec": "A2 · Natural parchment · Matching envelopes",
@@ -652,7 +679,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 10,
     "pick": true,
-    "unit": "set"
+    "unit": "set",
+    "sourceImage": "https://www.jampaper.com/cdn/shop/files/304624558-114690.png?v=1776880763&width=492"
   },
   {
     "group": "Takeaway cups",
@@ -662,7 +690,7 @@ const stock = [
     "pack": 100,
     "min": 1,
     "url": "https://www.webstaurantstore.com/choice-12-oz-white-smooth-double-wall-paper-hot-cup-and-lid-pack/50012DWW100.html",
-    "image": "https://cdnimg.webstaurantstore.com/images/products/large/759993/2596457.jpg",
+    "image": "assets/supply/t11.webp",
     "method": "Stamp",
     "mark": "Test the seal on the smooth outer wall, well below the drinking edge. Let it dry before stacking.",
     "spec": "12 oz · Double-wall paper · Black lids",
@@ -674,7 +702,8 @@ const stock = [
     "want": 100,
     "pick": true,
     "unit": "set",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cdnimg.webstaurantstore.com/images/products/large/759993/2596457.jpg"
   },
   {
     "group": "Laundry bags",
@@ -684,7 +713,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.bagzdepot.com/products/pocket-laundry-bag",
-    "image": "https://totebagfactory.com/cdn/shop/products/natural-color-small-cotton-laundry-totebag-tbf.jpg?v=1661975220&width=640",
+    "image": "assets/supply/b6.jpg",
     "method": "Embroidery",
     "mark": "Center the seal on the body and leave the 5 in pocket free for a laundry card.",
     "spec": "18 × 24 in · 6 oz cotton canvas · Drawstring",
@@ -694,7 +723,8 @@ const stock = [
     "id": "b6",
     "room": "Closet",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "sourceImage": "https://totebagfactory.com/cdn/shop/products/natural-color-small-cotton-laundry-totebag-tbf.jpg?v=1661975220&width=640"
   },
   {
     "group": "Doormats",
@@ -704,7 +734,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.homedepot.com/p/203563584",
-    "image": "https://images.thdstatic.com/productImages/400e98e0-8e17-4d2b-becd-40d143f1d29c/svn/tan-nedia-home-door-mats-o2099-64_600.jpg",
+    "image": "assets/supply/e0.webp",
     "method": "Stencil",
     "mark": "Stencil a bold PL monogram in black outdoor paint. Fine ring lettering gets lost in the pile.",
     "spec": "22 × 36 in · Natural coir · O2099",
@@ -715,7 +745,8 @@ const stock = [
     "room": "Entry & porch",
     "want": 1,
     "pick": true,
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://images.thdstatic.com/productImages/400e98e0-8e17-4d2b-becd-40d143f1d29c/svn/tan-nedia-home-door-mats-o2099-64_600.jpg"
   },
   {
     "group": "Golf towels",
@@ -725,7 +756,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://towelhub.com/w/16x26-hunter-green-velour-golf-towels-w-corner-grommet-and-hook",
-    "image": "https://cdn11.bigcommerce.com/s-mxyalgp26h/images/stencil/1280x1280/products/1102/1975/Hunter_Green_Golf_towel__62903.1710630826.jpg?c=1",
+    "image": "assets/supply/o10.webp",
     "method": "Embroidery",
     "mark": "Embroider the smooth velour near the corner opposite the brass hook.",
     "spec": "16 × 26 in · Cotton velour · Brass hook",
@@ -736,7 +767,8 @@ const stock = [
     "room": "Games & lawn",
     "want": 4,
     "pick": true,
-    "unit": "towel"
+    "unit": "towel",
+    "sourceImage": "https://cdn11.bigcommerce.com/s-mxyalgp26h/images/stencil/1280x1280/products/1102/1975/Hunter_Green_Golf_towel__62903.1710630826.jpg?c=1"
   },
   {
     "group": "River bags",
@@ -746,7 +778,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://vanlandstore.com/products/cav-waterproof-dry-bag",
-    "image": "https://vanlandstore.com/cdn/shop/files/CAVBag2.webp?v=1771432641&width=1638",
+    "image": "assets/supply/o8.webp",
     "method": "Patch",
     "mark": "Choose No Logo and loop a seal patch around the shoulder strap. Leave the vinyl intact.",
     "spec": "Vinyl · Roll closure · Shoulder strap",
@@ -759,7 +791,8 @@ const stock = [
     "pick": true,
     "unit": "bag",
     "contain": true,
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://vanlandstore.com/cdn/shop/files/CAVBag2.webp?v=1771432641&width=1638"
   },
   {
     "group": "Slippers",
@@ -769,7 +802,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://towelhub.com/w/black-waffle-slippers-closed-toe-brwfs01bk",
-    "image": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/1008/1771/167622224583010__44662.1792225274.jpg?c=1",
+    "image": "assets/supply/b7.webp",
     "method": "Patch",
     "mark": "Hand-tack a small embroidered seal to the upper. A stamped kraft band is quicker for larger groups.",
     "spec": "11½ in sole · Closed toe · Black waffle weave",
@@ -781,7 +814,8 @@ const stock = [
     "want": 15,
     "pick": true,
     "unit": "pair",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/1008/1771/167622224583010__44662.1792225274.jpg?c=1"
   },
   {
     "group": "Bar trays",
@@ -791,7 +825,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.crateandbarrel.com/parlour-wood-and-metal-round-bar-tray/s135840",
-    "image": "https://cb.scene7.com/is/image/Crate/PrlrWdMtlBrTrySOSSF26",
+    "image": "assets/supply/t13.jpg",
     "method": "Laser",
     "mark": "Order the plain tray and engrave the wood just inside the steel rim.",
     "spec": "Walnut-stained acacia · Polished steel rim",
@@ -802,7 +836,8 @@ const stock = [
     "room": "Bar & table",
     "want": 1,
     "pick": true,
-    "unit": "tray"
+    "unit": "tray",
+    "sourceImage": "https://cb.scene7.com/is/image/Crate/PrlrWdMtlBrTrySOSSF26"
   },
   {
     "group": "Sewing kits",
@@ -812,7 +847,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.muji.us/products/portable-sewing-set-f0s1",
-    "image": "https://www.muji.us/cdn/shop/products/4548718555246_02_1260_700x.jpg?v=1762442412",
+    "image": "assets/supply/c12.webp",
     "method": "Stamp",
     "mark": "Wrap the case in a narrow kraft paper band and stamp the ranch seal on the band.",
     "spec": "1½ × 2½ in · Thread snips · 4 needles",
@@ -823,7 +858,8 @@ const stock = [
     "room": "Bedroom",
     "want": 4,
     "pick": true,
-    "unit": "kit"
+    "unit": "kit",
+    "sourceImage": "https://www.muji.us/cdn/shop/products/4548718555246_02_1260_700x.jpg?v=1762442412"
   },
   {
     "group": "Seed packets",
@@ -833,7 +869,7 @@ const stock = [
     "pack": 25,
     "min": 1,
     "url": "https://www.jampaper.com/products/brown-kraft-4-coin-3x4-1-2-envelopes-item-356731206",
-    "image": "https://www.jampaper.com/cdn/shop/files/356731206-1.png?v=1776880914&width=639",
+    "image": "assets/supply/d8.jpg",
     "method": "Stamp",
     "mark": "Choose No Printing. Stamp each empty envelope with the seal and write the flower name below.",
     "spec": "3 × 4½ in · 28 lb kraft · Gummed flap",
@@ -844,7 +880,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 15,
     "pick": true,
-    "unit": "envelope"
+    "unit": "envelope",
+    "sourceImage": "https://www.jampaper.com/cdn/shop/files/356731206-1.png?v=1776880914&width=639"
   },
   {
     "group": "Pump bottles",
@@ -854,7 +891,7 @@ const stock = [
     "pack": 1,
     "min": 5,
     "url": "https://www.usplastic.com/catalog/item.aspx?itemid=152728",
-    "image": "https://usp.imgix.net/catalog/images/products/100/400/87678psku.jpg?auto=format&dpr=2&fit=max&w=400",
+    "image": "assets/supply/b12.jpg",
     "method": "UV DTF",
     "mark": "Use a cream seal and large product name on the 5⅝-inch label panel. Test adhesion before filling.",
     "spec": "16 fl oz · Amber PET · Black pump · Freestanding",
@@ -866,7 +903,8 @@ const stock = [
     "want": 12,
     "pick": true,
     "unit": "bottle",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://usp.imgix.net/catalog/images/products/100/400/87678psku.jpg?auto=format&dpr=2&fit=max&w=400"
   },
   {
     "group": "Pickleball paddles",
@@ -876,7 +914,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://customcornhole.com/custom-pickleball-paddle-set/",
-    "image": "https://cdn11.bigcommerce.com/s-g1i3k/images/stencil/500x659/products/15551/57258/Custom_Cornhole_LLC_Pickleball__69952.1707869285.jpg?c=2",
+    "image": "assets/supply/v3.webp",
     "method": "Supplier",
     "mark": "Upload the seal as a vector PDF. Specify deep green faces and ivory ink, then approve both sides of the proof.",
     "spec": "2 wood paddles · 2 balls · Carry bag",
@@ -888,7 +926,8 @@ const stock = [
     "want": 2,
     "pick": true,
     "unit": "set",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://cdn11.bigcommerce.com/s-g1i3k/images/stencil/500x659/products/15551/57258/Custom_Cornhole_LLC_Pickleball__69952.1707869285.jpg?c=2"
   },
   {
     "group": "Decks of cards",
@@ -898,7 +937,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.makeplayingcards.com/design/custom-back-standard-mpc-playing-cards.html",
-    "image": "https://cd2.makeplayingcards.com/AttachFiles/WebsiteImages/Product_Show/FI_8654.jpg",
+    "image": "assets/supply/g0.jpg",
     "method": "Supplier",
     "mark": "Repeat one ranch seal on every back, with the artwork inside the 5 mm border.",
     "spec": "54 cards · 63 × 88 mm · 2 jokers",
@@ -916,7 +955,8 @@ const stock = [
         6,
         12.45
       ]
-    ]
+    ],
+    "sourceImage": "https://cd2.makeplayingcards.com/AttachFiles/WebsiteImages/Product_Show/FI_8654.jpg"
   },
   {
     "group": "Table games",
@@ -926,7 +966,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.creativecrafthouse.com/products/double-6-wood-domino-set",
-    "image": "https://cdn.shopify.com/s/files/1/0642/1125/5480/files/dominoes-set-double-6-handcrafted-wooden-dominoes-in-box-creative-crafthouse-378999.jpg?v=1762103404&width=800",
+    "image": "assets/supply/g3.jpg",
     "method": "Laser",
     "mark": "Skip the text engraving option. Laser the seal into the center of the removable wooden lid.",
     "spec": "28 hardwood tiles · 8 × 4¾ in box",
@@ -938,7 +978,8 @@ const stock = [
     "want": 1,
     "pick": true,
     "unit": "game",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0642/1125/5480/files/dominoes-set-double-6-handcrafted-wooden-dominoes-in-box-creative-crafthouse-378999.jpg?v=1762103404&width=800"
   },
   {
     "group": "Paddle blanks",
@@ -948,7 +989,7 @@ const stock = [
     "pack": 6,
     "min": 1,
     "url": "https://shop.pydlife.com/products/wholesale-sublimation-pickleball-paddles-blanks-plywood-7-5-x-15-5-2-5-inch-thickness-double-sided-printable-one-side-white-one-side-wood-6-pack-24-pack-48-pack",
-    "image": "https://shop.pydlife.com/cdn/shop/files/PLSPW10PKP01WK-6.jpg?v=1723956402",
+    "image": "assets/supply/v4.jpg",
     "method": "Laser",
     "mark": "Engrave a small seal on the bare wood side just above the grip. Leave the white side clear.",
     "spec": "7½ × 15½ in · 10 mm plywood · One white face",
@@ -959,7 +1000,8 @@ const stock = [
     "room": "Games & lawn",
     "want": 4,
     "pick": true,
-    "unit": "paddle"
+    "unit": "paddle",
+    "sourceImage": "https://shop.pydlife.com/cdn/shop/files/PLSPW10PKP01WK-6.jpg?v=1723956402"
   },
   {
     "group": "Hangers",
@@ -969,7 +1011,7 @@ const stock = [
     "pack": 6,
     "min": 1,
     "url": "https://www.target.com/p/-/A-87442002",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_4f29a22e-454d-48ff-9d0a-4955ae9cdc71?fmt=pjpeg&hei=300&wid=300",
+    "image": "assets/supply/c1.jpg",
     "method": "Laser",
     "mark": "Test the stain first. Engrave the ranch monogram on the neck.",
     "spec": "17¼ in · 2 in shoulders · Lotus wood",
@@ -980,7 +1022,8 @@ const stock = [
     "room": "Closet",
     "want": 24,
     "pick": false,
-    "unit": "hanger"
+    "unit": "hanger",
+    "sourceImage": "https://target.scene7.com/is/image/Target/GUEST_4f29a22e-454d-48ff-9d0a-4955ae9cdc71?fmt=pjpeg&hei=300&wid=300"
   },
   {
     "group": "Throws",
@@ -990,7 +1033,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://shopthefoundcottage.com/collections/pillows-throws/products/waffle-weave-moss-green-cotton-throw-blanket-50x60-3f936",
-    "image": "https://shopthefoundcottage.com/cdn/shop/files/1791301195944NU6DX4MM0C1WX6HS1DF2_a1ac07ca-8e77-48b6-80d1-28f3b0cb7aaa_1024x1024_crop_center.png?v=1796688871",
+    "image": "assets/supply/c9.jpg",
     "method": "Patch",
     "mark": "Stitch a narrow canvas label with an ivory seal onto the hem.",
     "spec": "50 × 60 in · Cotton · Moss green",
@@ -1002,7 +1045,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "throw",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://shopthefoundcottage.com/cdn/shop/files/1791301195944NU6DX4MM0C1WX6HS1DF2_a1ac07ca-8e77-48b6-80d1-28f3b0cb7aaa_1024x1024_crop_center.png?v=1796688871"
   },
   {
     "group": "Coffee cups",
@@ -1012,7 +1056,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.crateandbarrel.com/wilder-16-oz.-speckled-stoneware-mug/s317608",
-    "image": "https://cb.scene7.com/is/image/Crate/WilderMugSSS21",
+    "image": "assets/supply/t12.jpg",
     "method": "UV DTF",
     "mark": "Keep the seal low on the exterior. Test adhesion on the reactive glaze and hand-wash after marking.",
     "spec": "16 oz · Portuguese stoneware · Sand and brown",
@@ -1023,7 +1067,8 @@ const stock = [
     "room": "Bar & table",
     "want": 16,
     "pick": false,
-    "unit": "mug"
+    "unit": "mug",
+    "sourceImage": "https://cb.scene7.com/is/image/Crate/WilderMugSSS21"
   },
   {
     "group": "Shower dispensers",
@@ -1033,7 +1078,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.maisonovo.com/products/wall-mounted-soap-dispenser-amber-black",
-    "image": "https://www.maisonovo.com/cdn/shop/files/01AmberBlackWMx3.jpg?v=1770998318&width=2000",
+    "image": "assets/supply/b1.jpg",
     "method": "UV DTF",
     "mark": "Apply a cream PL seal above the shampoo, conditioner or body wash label. Test one through a cleaning cycle.",
     "spec": "3 × 16.9 fl oz · Amber PET · Black finish",
@@ -1045,7 +1090,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "trio",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://www.maisonovo.com/cdn/shop/files/01AmberBlackWMx3.jpg?v=1770998318&width=2000"
   },
   {
     "group": "Totes",
@@ -1055,7 +1101,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.picnictime.com/products/market-waxed-canvas-tote-with-leatherette-handles",
-    "image": "https://www.picnictime.com/cdn/shop/files/wip9rtwjirjlnrgzfhkf.jpg?v=1776755147",
+    "image": "assets/supply/v0.jpg",
     "method": "Patch",
     "mark": "Stitch a saddle-tan leather seal between the brown handles. Avoid heat on the wax finish.",
     "spec": "20 × 14¾ × 7.9 in · Waxed canvas · Leatherette handles",
@@ -1067,7 +1113,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "tote",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://www.picnictime.com/cdn/shop/files/wip9rtwjirjlnrgzfhkf.jpg?v=1776755147"
   },
   {
     "group": "Pens",
@@ -1077,7 +1124,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.masterteacherawards.com/products/rosewood-twist-action-ballpoint-pen",
-    "image": "https://www.masterteacherawards.com/cdn/shop/files/236197_RosewoodPen.jpg?v=1772028078&width=350",
+    "image": "assets/supply/d2.jpg",
     "method": "Laser",
     "mark": "Order without personalization and engrave a small seal to the right of the clip.",
     "spec": "Rosewood · Black ink · 24k gold-plated fittings",
@@ -1102,7 +1149,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 5,
     "pick": false,
-    "unit": "pen"
+    "unit": "pen",
+    "sourceImage": "https://www.masterteacherawards.com/cdn/shop/files/236197_RosewoodPen.jpg?v=1772028078&width=350"
   },
   {
     "group": "Bottle openers",
@@ -1112,7 +1160,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://themannashop.com/products/brass-bottle-opener",
-    "image": "https://themannashop.com/cdn/shop/products/e867b600a776bd2c3e9ec6fcf5fc008a7ad22e75129273128ede78019e38f529_1024x1024.webp?v=1651702074",
+    "image": "assets/supply/t1.jpg",
     "method": "Laser",
     "mark": "Use a metal-capable laser for a small PL on the broadest flat surface.",
     "spec": "Solid brass · Made in the USA",
@@ -1123,7 +1171,8 @@ const stock = [
     "room": "Bar & table",
     "want": 2,
     "pick": false,
-    "unit": "opener"
+    "unit": "opener",
+    "sourceImage": "https://themannashop.com/cdn/shop/products/e867b600a776bd2c3e9ec6fcf5fc008a7ad22e75129273128ede78019e38f529_1024x1024.webp?v=1651702074"
   },
   {
     "group": "Umbrellas",
@@ -1133,7 +1182,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.totes.com/products/blue-line-auto-wooden-stick-umbrella",
-    "image": "https://www.totes.com/cdn/shop/products/9302_BRT_1.jpg?v=1754063644&width=1500",
+    "image": "assets/supply/e8.webp",
     "method": "Laser",
     "mark": "Engrave the wooden crook, leaving the water-repellent canopy intact.",
     "spec": "48 in canopy · Solid wood handle",
@@ -1145,7 +1194,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "umbrella",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://www.totes.com/cdn/shop/products/9302_BRT_1.jpg?v=1754063644&width=1500"
   },
   {
     "group": "Coasters",
@@ -1176,7 +1226,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.walmart.com/ip/19352358698",
-    "image": "https://i5.walmartimages.com/seo/Better-Homes-Gardens-Serving-Tray-with-Handles_a34612ab-d4cb-4826-a072-88126fb13501.7f99072b0269786aaf5273316e2621a2.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+    "image": "assets/supply/r4.jpg",
     "method": "Laser",
     "mark": "Mark the outer wood rim below one metal handle. Keep the serving surface smooth.",
     "spec": "18 × 12 in · Acacia · Raised sides and metal handles",
@@ -1188,7 +1238,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "tray",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://i5.walmartimages.com/seo/Better-Homes-Gardens-Serving-Tray-with-Handles_a34612ab-d4cb-4826-a072-88126fb13501.7f99072b0269786aaf5273316e2621a2.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640"
   },
   {
     "group": "Guest directories",
@@ -1198,7 +1249,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://laserlabcustom.com/products/binder-3-ring-1-inch-slant-d-ring-leatherette",
-    "image": "https://trophiesetctx.com/wp-content/uploads/2024/07/GFT1251-3026d9e6-324x324.png",
+    "image": "assets/supply/d11.webp",
     "method": "Supplier",
     "mark": "Choose Black/Gold and request the seal on the front only. Ask for a proof before production.",
     "spec": "10½ × 11½ in · Leatherette · 1 in D-rings",
@@ -1224,7 +1275,8 @@ const stock = [
     "want": 1,
     "pick": false,
     "unit": "book",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://trophiesetctx.com/wp-content/uploads/2024/07/GFT1251-3026d9e6-324x324.png"
   },
   {
     "group": "Pens",
@@ -1234,7 +1286,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://laserlabcustom.com/products/pen-wide-maple",
-    "image": "https://laserlabcustom.com/cdn/shop/files/LP203M--cbe0c926.jpg?v=1794307435&width=800",
+    "image": "assets/supply/d3.jpg",
     "method": "Supplier",
     "mark": "Choose the plain Maple style and ask for a single dark engraving on the broad barrel.",
     "spec": "Maple wood · Wide barrel · Black ink",
@@ -1259,7 +1311,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 5,
     "pick": false,
-    "unit": "pen"
+    "unit": "pen",
+    "sourceImage": "https://laserlabcustom.com/cdn/shop/files/LP203M--cbe0c926.jpg?v=1794307435&width=800"
   },
   {
     "group": "Throws",
@@ -1269,7 +1322,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.target.com/p/-/A-94687020",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_9d2a9737-24e5-4b27-a291-6d19a7eb12da?fmt=pjpeg&hei=300&wid=300",
+    "image": "assets/supply/c10.jpg",
     "method": "Embroidery",
     "mark": "Stitch a tone-on-tone seal near the corner with backing to support the knit.",
     "spec": "50 × 60 in · Green · Recycled cotton blend",
@@ -1280,7 +1333,8 @@ const stock = [
     "room": "Bedroom",
     "want": 4,
     "pick": false,
-    "unit": "throw"
+    "unit": "throw",
+    "sourceImage": "https://target.scene7.com/is/image/Target/GUEST_9d2a9737-24e5-4b27-a291-6d19a7eb12da?fmt=pjpeg&hei=300&wid=300"
   },
   {
     "group": "Bottle openers",
@@ -1290,7 +1344,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.webstaurantstore.com/choice-7-stainless-steel-bottle-opener/176SBO7.html",
-    "image": "https://cdnimg.webstaurantstore.com/images/products/large/596865/2133997.jpg",
+    "image": "assets/supply/t2.webp",
     "method": "Laser",
     "mark": "Mark the handle with a metal-capable laser. Choose plain stainless steel.",
     "spec": "Choice · 7 in · Stainless steel",
@@ -1309,7 +1363,8 @@ const stock = [
     "want": 2,
     "pick": false,
     "unit": "opener",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdnimg.webstaurantstore.com/images/products/large/596865/2133997.jpg"
   },
   {
     "group": "Golf towels",
@@ -1319,7 +1374,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://jplann.com/products/jp-lann-signature-tri-fold-golf-towel",
-    "image": "https://jplann.com/cdn/shop/files/ALLTOWELPHOTO.jpg?v=1708373538",
+    "image": "assets/supply/o11.jpg",
     "method": "Embroidery",
     "mark": "Pick forest green. Center a cream seal on the outer fold below the clip.",
     "spec": "16 × 24 in · Cotton terry · Grommet and clip",
@@ -1330,7 +1385,8 @@ const stock = [
     "room": "Games & lawn",
     "want": 4,
     "pick": false,
-    "unit": "towel"
+    "unit": "towel",
+    "sourceImage": "https://jplann.com/cdn/shop/files/ALLTOWELPHOTO.jpg?v=1708373538"
   },
   {
     "group": "Makeup towels",
@@ -1340,7 +1396,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://towelhub.com/w/13x13-black-washcloths-100-cotton-premium-plus-wc1313ppbk",
-    "image": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/593/1104/155700349528089__46505.1792225180.jpg?c=1",
+    "image": "assets/supply/b3.webp",
     "method": "Embroidery",
     "mark": "Place the seal just above the woven border in warm ivory thread.",
     "spec": "13 × 13 in · Black cotton terry · 520 GSM",
@@ -1351,7 +1407,8 @@ const stock = [
     "room": "Bath",
     "want": 15,
     "pick": false,
-    "unit": "cloth"
+    "unit": "cloth",
+    "sourceImage": "https://towelhub.b-cdn.net/s-mxyalgp26h/images/stencil/1280x1280/products/593/1104/155700349528089__46505.1792225180.jpg?c=1"
   },
   {
     "group": "Valet trays",
@@ -1361,7 +1418,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://nwcustommade.com/products/custom-logo-leather-valet-tray",
-    "image": "https://nwcustommade.com/cdn/shop/files/Custom-Logo-Leather-Valet-Tray.jpg?v=1793408391&width=1080",
+    "image": "assets/supply/b5.jpg",
     "method": "Supplier",
     "mark": "Upload the ranch seal for laser engraving and approve the maker’s mockup. Choose brown with antique brass snaps.",
     "spec": "6 in square · Full-grain leather · Made in Oregon",
@@ -1374,7 +1431,8 @@ const stock = [
     "pick": false,
     "unit": "tray",
     "cover": true,
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://nwcustommade.com/cdn/shop/files/Custom-Logo-Leather-Valet-Tray.jpg?v=1793408391&width=1080"
   },
   {
     "group": "Slippers",
@@ -1384,7 +1442,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://heartisans.org/products/alan-pendergrass-robes-cotton-waffle-spa-slippers",
-    "image": "https://heartisans.org/cdn/shop/products/c29c614112736cd000b5075a5ef491c80f511706571dfc26eb82dafc9f13746d_800x.jpg?v=1641490222",
+    "image": "assets/supply/b8.jpg",
     "method": "Embroidery",
     "mark": "Open the adjustable flap and stitch the ranch seal on top in tobacco brown.",
     "spec": "White cotton waffle · Adjustable strap · Adult sizes",
@@ -1395,7 +1453,8 @@ const stock = [
     "room": "Bath",
     "want": 15,
     "pick": false,
-    "unit": "pair"
+    "unit": "pair",
+    "sourceImage": "https://heartisans.org/cdn/shop/products/c29c614112736cd000b5075a5ef491c80f511706571dfc26eb82dafc9f13746d_800x.jpg?v=1641490222"
   },
   {
     "group": "Bedside carafes",
@@ -1405,7 +1464,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.target.com/p/-/A-89783650",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_60385d51-cf43-4111-a9c1-3c991024e566?fmt=pjpeg&hei=800&wid=800",
+    "image": "assets/supply/b11.jpg",
     "method": "Laser",
     "mark": "Etch a small seal on the flat exterior base of the tumbler so it shows when inverted. Test for clearance.",
     "spec": "33 fl oz · Gray ribbed glass · Tumbler lid",
@@ -1417,7 +1476,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "set",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://target.scene7.com/is/image/Target/GUEST_60385d51-cf43-4111-a9c1-3c991024e566?fmt=pjpeg&hei=800&wid=800"
   },
   {
     "group": "Hangers",
@@ -1427,7 +1487,7 @@ const stock = [
     "pack": 6,
     "min": 1,
     "url": "https://storageworks.us/products/extra-wide-shoulder-cedar-coat-hanger-for-coats-shirts",
-    "image": "https://storageworks.us/cdn/shop/files/SW2107AMRQ6-StorageWorksHanger-01.png?v=1785750131&width=800",
+    "image": "assets/supply/c2.jpg",
     "method": "Laser",
     "mark": "Keep the mark small and centered on the bridge, clear of the metal hook.",
     "spec": "17½ in · 2¼ in shoulders · Solid cedar",
@@ -1438,7 +1498,8 @@ const stock = [
     "room": "Closet",
     "want": 24,
     "pick": false,
-    "unit": "hanger"
+    "unit": "hanger",
+    "sourceImage": "https://storageworks.us/cdn/shop/files/SW2107AMRQ6-StorageWorksHanger-01.png?v=1785750131&width=800"
   },
   {
     "group": "Shoehorns",
@@ -1448,7 +1509,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.muji.us/collections/shoes/products/wooden-shoehorn-long-mad23a3a",
-    "image": "https://www.muji.us/cdn/shop/files/4550583422288_org_700x.jpg?v=1764968762",
+    "image": "assets/supply/c4.webp",
     "method": "UV DTF",
     "mark": "Test a small warm-white monogram on the coated handle. Keep the spoon smooth.",
     "spec": "22 in · Urethane-coated birch · Hanging cord",
@@ -1458,7 +1519,8 @@ const stock = [
     "id": "c4",
     "room": "Closet",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "sourceImage": "https://www.muji.us/cdn/shop/files/4550583422288_org_700x.jpg?v=1764968762"
   },
   {
     "group": "Boot jacks",
@@ -1490,7 +1552,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.walmart.com/ip/197299659",
-    "image": "https://i5.walmartimages.com/seo/Small-Sewing-Travel-Kit-9-Piece-notions-in-one-black-case_b26f870e-1fbd-44d4-9908-9201bfecf1ba_1.cd9e07850d42a242b25ebf117212daf2.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+    "image": "assets/supply/c11.jpg",
     "method": "UV DTF",
     "mark": "Apply a small ivory seal to the black case, testing adhesion on one first.",
     "spec": "6 threaded needles · 2 buttons · Safety pin",
@@ -1501,7 +1563,8 @@ const stock = [
     "room": "Bedroom",
     "want": 4,
     "pick": false,
-    "unit": "kit"
+    "unit": "kit",
+    "sourceImage": "https://i5.walmartimages.com/seo/Small-Sewing-Travel-Kit-9-Piece-notions-in-one-black-case_b26f870e-1fbd-44d4-9908-9201bfecf1ba_1.cd9e07850d42a242b25ebf117212daf2.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640"
   },
   {
     "group": "Totes",
@@ -1511,7 +1574,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.floursacktowels.com/products/market-canvas-tote-bag-premium-shopper-grocery-bag",
-    "image": "https://www.floursacktowels.com/cdn/shop/files/tf255-market-canvas-tote-angled_700x700.jpg?v=1720110909",
+    "image": "assets/supply/o2.jpg",
     "method": "Stamp",
     "mark": "Use a dark, washable fabric ink to stamp the natural canvas between the straps.",
     "spec": "12 oz canvas · 15 × 15 × 7 in",
@@ -1522,7 +1585,8 @@ const stock = [
     "room": "Pool & river",
     "want": 4,
     "pick": false,
-    "unit": "tote"
+    "unit": "tote",
+    "sourceImage": "https://www.floursacktowels.com/cdn/shop/files/tf255-market-canvas-tote-angled_700x700.jpg?v=1720110909"
   },
   {
     "group": "Bandanas",
@@ -1532,7 +1596,7 @@ const stock = [
     "pack": 12,
     "min": 1,
     "url": "https://bandanasupply.com/products/wholesale-solid-color-bandana-12-piece",
-    "image": "https://bandanasupply.com/cdn/shop/products/black_1536x1536.png?v=1564335548",
+    "image": "assets/supply/o4.jpg",
     "method": "Stamp",
     "mark": "Stamp a corner in opaque ivory fabric ink and cure before folding.",
     "spec": "22 in square · Cotton · Hemmed",
@@ -1543,7 +1607,8 @@ const stock = [
     "room": "Pool & river",
     "want": 15,
     "pick": false,
-    "unit": "bandana"
+    "unit": "bandana",
+    "sourceImage": "https://bandanasupply.com/cdn/shop/products/black_1536x1536.png?v=1564335548"
   },
   {
     "group": "Bandanas",
@@ -1553,7 +1618,7 @@ const stock = [
     "pack": 1,
     "min": 50,
     "url": "https://www.qstomize.com/products/custom-bandanas",
-    "image": "https://cdn.qstomize.com/products/custom-bandanas-flat.webp",
+    "image": "assets/supply/o5.webp",
     "method": "Supplier",
     "mark": "Send original paisley artwork built around the ranch seal. Select cotton and screen print, then approve the proof.",
     "spec": "22 in square · Hemmed cotton · Custom print",
@@ -1565,7 +1630,8 @@ const stock = [
     "want": 15,
     "pick": false,
     "unit": "bandana",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://cdn.qstomize.com/products/custom-bandanas-flat.webp"
   },
   {
     "group": "Straw hats",
@@ -1575,7 +1641,7 @@ const stock = [
     "pack": 1,
     "min": 4,
     "url": "https://queenshatbar.com/products/natural-palm-leaf-cowboy-hat-with-braided-band",
-    "image": "https://queenshatbar.com/cdn/shop/files/e18fea3943b795f96c81d90a0171dc52b314f6176570e20566dd7978fd19c249.jpg?v=1788029394&width=3024",
+    "image": "assets/supply/o7.jpg",
     "method": "Patch",
     "mark": "Loop an engraved leather tab over the brown braid without piercing the straw.",
     "spec": "Natural palm leaf · Elastic band · 57–59 cm",
@@ -1587,7 +1653,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "hat",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://queenshatbar.com/cdn/shop/files/e18fea3943b795f96c81d90a0171dc52b314f6176570e20566dd7978fd19c249.jpg?v=1788029394&width=3024"
   },
   {
     "group": "River bags",
@@ -1597,7 +1664,7 @@ const stock = [
     "pack": 1,
     "min": 50,
     "url": "https://www.qstomize.com/products/dry-bag-waterproof",
-    "image": "https://cdn.qstomize.com/products/dry-bag-waterproof.webp",
+    "image": "assets/supply/o9.webp",
     "method": "Supplier",
     "mark": "Request a black bag with a small ivory seal centered beneath the roll. Approve the mockup before printing.",
     "spec": "10 L · Roll-top · Shoulder strap",
@@ -1609,7 +1676,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "bag",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://cdn.qstomize.com/products/dry-bag-waterproof.webp"
   },
   {
     "group": "Pickleball paddles",
@@ -1619,7 +1687,7 @@ const stock = [
     "pack": 10,
     "min": 1,
     "url": "https://www.minisportsballs.com/product/UMSB-WPBS/Pickleball-Sets%2C-Wooden-Blank.html",
-    "image": "https://www.minisportsballs.com/assets/Image/Product/detailsbig/CMSB-WPBS-BlankSet.jpg",
+    "image": "assets/supply/o13.jpg",
     "method": "Laser",
     "mark": "Order in groups of ten sets for the listed rate. Engrave a small monogram above the grip.",
     "spec": "2 wood paddles · 1 ball · Mesh bag",
@@ -1630,7 +1698,8 @@ const stock = [
     "room": "Games & lawn",
     "want": 2,
     "pick": false,
-    "unit": "set"
+    "unit": "set",
+    "sourceImage": "https://www.minisportsballs.com/assets/Image/Product/detailsbig/CMSB-WPBS-BlankSet.jpg"
   },
   {
     "group": "Pens",
@@ -1640,7 +1709,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.masterteacherawards.com/products/rosewood-rollerball-pen-pull-off-cap",
-    "image": "https://www.masterteacherawards.com/cdn/shop/files/PN1603_Rollerball-Pen.jpg?v=1770313092&width=350",
+    "image": "assets/supply/d1.jpg",
     "method": "Laser",
     "mark": "Select “No Thanks” for personalization. Test a small seal on the cap beside the clip.",
     "spec": "Rosewood · Black ink · 24k gold-plated fittings",
@@ -1665,7 +1734,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 5,
     "pick": false,
-    "unit": "pen"
+    "unit": "pen",
+    "sourceImage": "https://www.masterteacherawards.com/cdn/shop/files/PN1603_Rollerball-Pen.jpg?v=1770313092&width=350"
   },
   {
     "group": "Stationery",
@@ -1675,7 +1745,7 @@ const stock = [
     "pack": 10,
     "min": 1,
     "url": "https://www.hitchcockpaper.com/products/blank-cards-and-envelopes-set-of-10",
-    "image": "https://www.hitchcockpaper.com/cdn/shop/products/cougarcards.png?v=1598296472&width=1080",
+    "image": "assets/supply/d5.webp",
     "method": "Stamp",
     "mark": "Stamp a small seal high on the front. Leave the entire inside blank.",
     "spec": "A2 · 100 lb white cover · 70 lb envelopes",
@@ -1686,7 +1756,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 10,
     "pick": false,
-    "unit": "set"
+    "unit": "set",
+    "sourceImage": "https://www.hitchcockpaper.com/cdn/shop/products/cougarcards.png?v=1598296472&width=1080"
   },
   {
     "group": "Postcards",
@@ -1696,7 +1767,7 @@ const stock = [
     "pack": 15,
     "min": 1,
     "url": "https://www.artsupplywarehouse.com/products/strathmore-watercolor-postcards-140lb-15-sheets-4-x6-%7CSTM704-4.html",
-    "image": "https://img2.activant-inet.com/custom/039096/Image/gSTM704-4.jpg",
+    "image": "assets/supply/d7.jpg",
     "method": "Stamp",
     "mark": "Test the seal on the textured paper first, then stamp a corner clear of the mailing lines.",
     "spec": "4 × 6 in · 140 lb watercolor paper · Ruled back",
@@ -1707,7 +1778,8 @@ const stock = [
     "room": "Welcome desk",
     "want": 25,
     "pick": false,
-    "unit": "card"
+    "unit": "card",
+    "sourceImage": "https://img2.activant-inet.com/custom/039096/Image/gSTM704-4.jpg"
   },
   {
     "group": "Guest directories",
@@ -1717,7 +1789,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://trophiesetctx.com/product/rawhide-laserable-leatherette-3-ring-binder-with-1-slant-d-rings/",
-    "image": "https://trophiesetctx.com/wp-content/uploads/2024/07/GFT1252-1211b104-324x324.png",
+    "image": "assets/supply/d12.webp",
     "method": "Supplier",
     "mark": "Upload the ranch seal and choose logo engraving. Send clean vector art to avoid redraw charges.",
     "spec": "10½ × 11½ in · Leatherette · 1 in D-rings",
@@ -1729,7 +1801,8 @@ const stock = [
     "want": 1,
     "pick": false,
     "unit": "book",
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://trophiesetctx.com/wp-content/uploads/2024/07/GFT1252-1211b104-324x324.png"
   },
   {
     "group": "Doormats",
@@ -1760,7 +1833,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://anjimountain.com/products/wooden-boot-tray-single-tier-rectangle-ripple-018",
-    "image": "https://anjimountain.com/cdn/shop/products/AMB0TSS2F-01-018_hero.jpg?v=1683818237&width=416",
+    "image": "assets/supply/e3.jpg",
     "method": "Laser",
     "mark": "Engrave the seal on the front wood rail after testing the finish underneath.",
     "spec": "26½ × 18½ in · Acacia · Coir insert",
@@ -1770,7 +1843,8 @@ const stock = [
     "id": "e3",
     "room": "Entry & porch",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "sourceImage": "https://anjimountain.com/cdn/shop/products/AMB0TSS2F-01-018_hero.jpg?v=1683818237&width=416"
   },
   {
     "group": "Umbrella stands",
@@ -1821,7 +1895,7 @@ const stock = [
     "pack": 6,
     "min": 1,
     "url": "https://www.webstaurantstore.com/acopa-flex-waiters-corkscrew-with-dark-wood-handle/553FLWCSBW.html",
-    "image": "https://cdnimg.webstaurantstore.com/images/products/large/610375/2201155.jpg",
+    "image": "assets/supply/t3.webp",
     "method": "Laser",
     "mark": "Order the dark wood option in multiples of six. Engrave the side clear of the lever.",
     "spec": "Dark wood · Two-step lever · Cap lifter",
@@ -1833,7 +1907,8 @@ const stock = [
     "want": 2,
     "pick": false,
     "unit": "opener",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdnimg.webstaurantstore.com/images/products/large/610375/2201155.jpg"
   },
   {
     "group": "Coasters",
@@ -1843,7 +1918,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://lancasterlasersupply.net/products/round-slate-coaster-2",
-    "image": "https://cdn11.bigcommerce.com/s-jzu0jcwr1w/images/stencil/1280x1280/products/120/735/Untitled_12__58765.1751560245.png?c=1",
+    "image": "assets/supply/t5.webp",
     "method": "Laser",
     "mark": "Engrave a pale seal in the center, leaving the natural edge visible.",
     "spec": "Approx. 4 in · Slate · Three felt feet",
@@ -1855,7 +1930,8 @@ const stock = [
     "want": 16,
     "pick": false,
     "unit": "coaster",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdn11.bigcommerce.com/s-jzu0jcwr1w/images/stencil/1280x1280/products/120/735/Untitled_12__58765.1751560245.png?c=1"
   },
   {
     "group": "Coasters",
@@ -1865,7 +1941,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://cutblanks.com/products/round-coaster-with-no-drip-stitched-edge",
-    "image": "https://cutblanks.com/cdn/shop/files/3ky6plrh.png?v=1703894628",
+    "image": "assets/supply/t6.jpg",
     "method": "Stamp",
     "mark": "Use a heated brass die on a test piece before pressing the full seal.",
     "spec": "4½ in · ¼ in thick · Nylon stitching",
@@ -1877,7 +1953,8 @@ const stock = [
     "want": 16,
     "pick": false,
     "unit": "coaster",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cutblanks.com/cdn/shop/files/3ky6plrh.png?v=1703894628"
   },
   {
     "group": "Coasters",
@@ -1887,7 +1964,7 @@ const stock = [
     "pack": 4,
     "min": 1,
     "url": "https://www.crateandbarrel.com/tondo-acacia-wood-coasters-set-of-4/s361523",
-    "image": "https://cb.scene7.com/is/image/Crate/AcaciaWoodCoastersS4SSS23",
+    "image": "assets/supply/t7.jpg",
     "method": "Laser",
     "mark": "Place the seal in the flat center of the wood, clear of the raised lip.",
     "spec": "Hand-carved acacia · Raised edge",
@@ -1899,7 +1976,8 @@ const stock = [
     "want": 16,
     "pick": false,
     "unit": "coaster",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://cb.scene7.com/is/image/Crate/AcaciaWoodCoastersS4SSS23"
   },
   {
     "group": "Cocktail napkins",
@@ -1909,7 +1987,7 @@ const stock = [
     "pack": 50,
     "min": 1,
     "url": "https://us.mydrap.com/product/natural-linen-cocktail-napkins-50-units/",
-    "image": "https://us.mydrap.com/_next/image?q=75&url=https%3A%2F%2Fxq0oxrefmdxysxht.public.blob.vercel-storage.com%2Fcatalogue%2Fnatural-linen-cocktail-napkins-50-units%2Fh6azf0qodrk7imc9khww-5WPcvQPeRMbOMDQoYpH4D6UCUNRwDK.jpg&w=3840",
+    "image": "assets/supply/t9.jpg",
     "method": "Stamp",
     "mark": "Stamp a small dark brown seal on one corner using washable textile ink.",
     "spec": "4.3 in square · Natural linen · Perforated roll",
@@ -1921,7 +1999,8 @@ const stock = [
     "want": 50,
     "pick": false,
     "unit": "napkin",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://us.mydrap.com/_next/image?q=75&url=https%3A%2F%2Fxq0oxrefmdxysxht.public.blob.vercel-storage.com%2Fcatalogue%2Fnatural-linen-cocktail-napkins-50-units%2Fh6azf0qodrk7imc9khww-5WPcvQPeRMbOMDQoYpH4D6UCUNRwDK.jpg&w=3840"
   },
   {
     "group": "Glassware",
@@ -1931,7 +2010,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.crateandbarrel.com/direction-9-oz.-hand-blown-double-old-fashioned-glass/s559792",
-    "image": "https://cb.scene7.com/is/image/Crate/DirectionDOF9ozSSS22",
+    "image": "assets/supply/t15.jpg",
     "method": "Laser",
     "mark": "Choose non-personalized glass and test a small frosted seal above the base.",
     "spec": "9 oz · Hand-blown glass · Heavy base",
@@ -1943,7 +2022,8 @@ const stock = [
     "want": 16,
     "pick": false,
     "unit": "glass",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cb.scene7.com/is/image/Crate/DirectionDOF9ozSSS22"
   },
   {
     "group": "Totes",
@@ -1953,7 +2033,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.llbean.com/llb/shop/33381?LLB_NVP_CATEGORYIDLIST=33381&catalog_id=AM&csp=a&isItemId=true&itemId=112636",
-    "image": "https://cdni.llbean.net/is/image/wim/112636_38875_41?defaultImage=llbprod%2F112636_38875_41&hei=1092&resMode=sharp2&wid=950",
+    "image": "assets/supply/v2.webp",
     "method": "Patch",
     "mark": "Skip the monogram. Hand-stitch an engraved leather seal between the olive straps.",
     "spec": "Medium · 17 L · 24 oz cotton canvas · Made in Maine",
@@ -1965,7 +2045,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "tote",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdni.llbean.net/is/image/wim/112636_38875_41?defaultImage=llbprod%2F112636_38875_41&hei=1092&resMode=sharp2&wid=950"
   },
   {
     "group": "Luggage racks",
@@ -1975,7 +2056,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.target.com/p/reese-luggage-rack-with-shelf-dark-espresso-brown-winsome/-/A-52379051",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_270feb6b-c568-471d-a1c4-1e750356766d?fmt=pjpeg&hei=300&wid=300",
+    "image": "assets/supply/r0.jpg",
     "method": "Laser",
     "mark": "Apply the seal to the broad face of an outer leg. Test the dark finish on the underside first.",
     "spec": "26½ in wide · Hardwood · Black nylon straps",
@@ -1987,7 +2068,8 @@ const stock = [
     "want": 4,
     "pick": false,
     "unit": "rack",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://target.scene7.com/is/image/Target/GUEST_270feb6b-c568-471d-a1c4-1e750356766d?fmt=pjpeg&hei=300&wid=300"
   },
   {
     "group": "Guest trays",
@@ -1997,7 +2079,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.walmart.com/ip/5220248587",
-    "image": "https://i5.walmartimages.com/seo/Better-Homes-Gardens-Acacia-Wood-Tray-Organizer-Walnut_03ea339a-5e03-4ca3-9f3a-8c439a7de61b.94e8b6a1c7fd8b2c0eb910557743fb5b.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+    "image": "assets/supply/r3.jpg",
     "method": "Laser",
     "mark": "Place a small seal inside one short end, where a watch or glasses will leave it visible.",
     "spec": "9 × 5 in · Acacia · Walnut finish",
@@ -2008,7 +2090,8 @@ const stock = [
     "room": "Bedroom",
     "want": 4,
     "pick": false,
-    "unit": "tray"
+    "unit": "tray",
+    "sourceImage": "https://i5.walmartimages.com/seo/Better-Homes-Gardens-Acacia-Wood-Tray-Organizer-Walnut_03ea339a-5e03-4ca3-9f3a-8c439a7de61b.94e8b6a1c7fd8b2c0eb910557743fb5b.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640"
   },
   {
     "group": "Decks of cards",
@@ -2018,7 +2101,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.printerstudio.com/personalized/make-own-photo-playing-cards.html",
-    "image": "https://cd2.printerstudio.com/attachfiles/websiteimages/product_sample/8242C8BC0286D6EE1F2898742DEDE6EC08B71315.jpg",
+    "image": "assets/supply/g1.jpg",
     "method": "Supplier",
     "mark": "Use one photo of the windmill with the seal in the lower corner. Apply it to every card back.",
     "spec": "Poker size · 2½ × 3½ in · Smooth stock",
@@ -2036,7 +2119,8 @@ const stock = [
         6,
         12.95
       ]
-    ]
+    ],
+    "sourceImage": "https://cd2.printerstudio.com/attachfiles/websiteimages/product_sample/8242C8BC0286D6EE1F2898742DEDE6EC08B71315.jpg"
   },
   {
     "group": "Decks of cards",
@@ -2046,7 +2130,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://whcustomco.com/product/custom-playing-cards/",
-    "image": "https://whcustomco.com/wp-content/uploads/2026/12/WH-Custom-Playing-Cards-River-Room-Poker-Table-Revised-1024x1024.webp",
+    "image": "assets/supply/g2.jpg",
     "method": "Supplier",
     "mark": "Upload the ranch design for all backs and request a free mockup. The photo shows sample artwork.",
     "spec": "300 gsm · Semi-gloss · Acrylic case",
@@ -2059,7 +2143,8 @@ const stock = [
     "pick": false,
     "unit": "deck",
     "cover": true,
-    "sample": true
+    "sample": true,
+    "sourceImage": "https://whcustomco.com/wp-content/uploads/2026/12/WH-Custom-Playing-Cards-River-Room-Poker-Table-Revised-1024x1024.webp"
   },
   {
     "group": "Table games",
@@ -2069,7 +2154,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.creativecrafthouse.com/products/shut-the-box-game-1-12-family-game-for-all-ages",
-    "image": "https://cdn.shopify.com/s/files/1/0642/1125/5480/files/shut-the-box-game-1-12-premium-family-game-for-all-ages-creative-crafthouse-219491.jpg?v=1762100188&width=800",
+    "image": "assets/supply/g4.jpg",
     "method": "Laser",
     "mark": "Order the plain red version and laser the seal onto the front wooden rail.",
     "spec": "12 hardwood tiles · Red felt · Wooden dice",
@@ -2081,7 +2166,8 @@ const stock = [
     "want": 1,
     "pick": false,
     "unit": "game",
-    "contain": true
+    "contain": true,
+    "sourceImage": "https://cdn.shopify.com/s/files/1/0642/1125/5480/files/shut-the-box-game-1-12-premium-family-game-for-all-ages-creative-crafthouse-219491.jpg?v=1762100188&width=800"
   },
   {
     "group": "Table games",
@@ -2091,7 +2177,7 @@ const stock = [
     "pack": 1,
     "min": 1,
     "url": "https://www.tenthousandvillages.com/collections/home/products/dice-box",
-    "image": "https://www.tenthousandvillages.com/cdn/shop/products/6821610-WEB-10.jpg?v=1726763843&width=1500",
+    "image": "assets/supply/g5.jpg",
     "method": "Laser",
     "mark": "Test the seal on a clear area inside the lid, away from the hinges and brass inlay.",
     "spec": "6 wooden dice · Brass dots · 2½ in box",
@@ -2103,6 +2189,7 @@ const stock = [
     "want": 1,
     "pick": false,
     "unit": "game",
-    "cover": true
+    "cover": true,
+    "sourceImage": "https://www.tenthousandvillages.com/cdn/shop/products/6821610-WEB-10.jpg?v=1726763843&width=1500"
   }
 ];
