@@ -99,7 +99,7 @@ function render(){
  $('h1').textContent=({catalog:'The Supply Room',saved:'Saved supplies',kits:'Guest kits',suppliers:'Suppliers',branding:'Branding guide'})[page];
  $('#summary').innerHTML=page==='branding'?'<span>'+methodCodes.length+' methods</span><span>'+supplierList.length+' supplier options</span>':page==='kits'?'<span>4 bedrooms</span><span>9 beds</span><span>15 guests</span>':page==='saved'?'<span>'+saved.size+' saved on this device</span>':`<span><b>${groups.length}</b> items</span><span><b>${stock.length}</b> options</span><span><b>${suppliers.length}</b> suppliers</span>`;
  if(!browse){if(page==='kits')kitsPage();else if(page==='branding')guidePage();else directory();return}
- side();results();
+ $('#extra').replaceChildren();side();results();
 }
 function results(){
  const q=$('#q').value.trim(),f=filter,sort=$('#sort').value;

@@ -134,7 +134,7 @@ async function test(browser, width) {
   }
   await sel('[data-card=t10] [data-explain]').click();
   assert.equal(await sel('#dtitle').innerText(),'UV DTF');
-  await sel('[data-show-method]').click();
+  await sel('#drawer [data-show-method]').click();
   assert.equal(await sel('.card').count(),10);
   await page.goto(new URL('#branding/embroidery',base).href);
   await sel('#guideTitle').waitFor();
