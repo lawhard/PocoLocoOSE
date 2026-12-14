@@ -1,0 +1,25 @@
+name: Supply Room browser checks
+on:
+  push:
+    paths:
+      - index.html
+      - ranch.css
+      - ranch.js
+      - catalog.js
+      - tests/smoke.cjs
+      - .github/workflows/catalog-check.yml
+permissions:
+  contents: read
+jobs:
+  shopping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-save playwright-core@1.56.1
+      - name: Check catalog, pack quantities, budget and order export
+        run: |
+          python3 -m http.server 8070 --bind 127.0.0.1 > /dev/null 2>&1 &
+          node tests/smoke.cjs
