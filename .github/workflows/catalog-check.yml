@@ -6,6 +6,7 @@ on:
       - ranch.css
       - ranch.js
       - catalog.js
+      - branding.js
       - photos.html
       - assets/supply/**
       - assets/img/**

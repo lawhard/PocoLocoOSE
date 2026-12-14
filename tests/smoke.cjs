@@ -86,6 +86,68 @@ async function test(browser, width) {
   await sel('[data-page=suppliers]').click();
   await fit('html');
   assert.ok(await sel('.directory article').count()>=60);
+
+  await sel('#logoSeller').check();
+  assert.equal(await sel('.directory article').count(),24);
+  assert.equal(await sel('.directory .serviceAction').count(),28);
+  await sel('#txseller').check();
+  assert.ok(await sel('.directory .serviceAction').count()>=1);
+  await sel('nav [data-page=branding]').click();
+  assert.equal(await sel('#guideTitle').innerText(),'UV DTF');
+  const ids=await sel('#guideSelect option').evaluateAll(os=>os.map(o=>o.value));
+  assert.ok(ids.length>=11);
+  for(const id of ids){
+    if(width>830)await sel('.methodButtons [data-guide="'+id+'"]').click();
+    else await sel('#guideSelect').selectOption(id);
+    await fit('html');
+    assert.ok(await sel('.example').count()>=2);
+    assert.ok((await sel('.methodHero p').innerText()).length>75);
+  }
+  await sel('.guideTop [data-provider=supplier]').click();
+  assert.equal(await sel('.card').count(),28);
+  await fit('html');
+  async function filterFor(provider,method=''){
+    await sel('#filters').click();
+    await sel('select[name=provider]').selectOption(provider);
+    await sel('select[name=method]').selectOption(method);
+    await sel('[data-do=apply]').click();
+  }
+  await filterFor('included');
+  assert.equal(await sel('.card').count(),15);
+  await filterFor('extra');
+  assert.equal(await sel('.card').count(),13);
+  await sel('[data-card=g3] h3 button').click();
+  assert.match(await sel('.serviceInfo').innerText(),/10 games/);
+  await sel('.serviceInfo [data-explain]').first().click();
+  assert.equal(await sel('#dtitle').innerText(),'Laser engraving');
+  await sel('.dfoot [data-back=product]').click();
+  assert.equal(await sel('#subtotal').innerText(),'$23.75');
+  await sel('[data-do=close]').click();
+  await filterFor('supplier','Textile');
+  assert.equal(await sel('.card').count(),2);
+  await sel('nav [data-page=catalog]').click();
+  await sel('[data-view=grid]').click();
+  if(width>830){
+    await sel('#vendorQuick').check();
+    assert.equal(await sel('.card').count(),28);
+    await sel('#vendorQuick').uncheck();
+  }
+  await sel('[data-card=t10] [data-explain]').click();
+  assert.equal(await sel('#dtitle').innerText(),'UV DTF');
+  await sel('[data-show-method]').click();
+  assert.equal(await sel('.card').count(),10);
+  await page.goto(new URL('#branding/embroidery',base).href);
+  await sel('#guideTitle').waitFor();
+  assert.equal(await sel('#guideTitle').innerText(),'Embroidery');
+  await page.goto(new URL('#supplier-branded',base).href);
+  await sel('[data-card=d0]').waitFor();
+  assert.equal(await sel('.card').count(),28);
+  await page.goto(new URL('#sample',base).href);
+  await sel('[data-do=addKit]').waitFor();
+  assert.match(await sel('.dfoot').innerText(),/107\.88/);
+  await sel('[data-do=close]').click();
+  assert.ok(await sel('.card').count()>=90);
+  console.log('Branding and supplier filters passed at '+width+'px');
   assert.deepEqual(failures,[]);
   console.log('Shopping flow passed at '+width+'px');
   await page.close();

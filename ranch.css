@@ -77,3 +77,97 @@ dialog{padding:0;max-height:100dvh;max-width:100%;background:var(--paper);color:
 .comparejump{border-top:1px solid #becfbf;padding-top:9px;margin-top:9px;width:100%;justify-content:space-between}
 .inside .photo img{object-fit:contain}.inside .mini .photo.cover img{object-fit:cover}
 @media(max-width:380px){.tools{gap:5px}.tools .line{padding-inline:7px}.tools .sort select{padding-left:9px;padding-right:21px}.tools .sort svg{right:5px}.views button{width:28px}.brand{font-size:17px}.actions{gap:8px}.list .buy{flex-wrap:wrap}.actions #bag{padding-inline:7px}}
+
+/* Ranch branding guide and supplier services */
+nav,.dealerChecks{white-space:nowrap}
+.sideGuide{padding:4px 0;margin-top:10px}
+.learn,.quoteJump,.serviceAction{font-size:12px;color:var(--green);text-align:left;gap:5px;justify-content:flex-start}
+.learn svg,.quoteJump svg,.sideGuide svg,.service svg,.serviceAction svg{width:14px;height:14px}
+.learn svg:last-child{opacity:.77}
+.meta .learn{color:#4c5b4f;font-size:inherit}
+.service{display:flex;align-self:flex-start;border-radius:4px;padding:4px 7px;font-size:11px;line-height:1.3;font-weight:550;color:#23553c;background:#e9f0e5;margin:8px 0 -3px;gap:5px;text-align:left;justify-content:flex-start}
+.service.separate,.serviceInfo.separate{color:#744525;background:#f5eddf}
+.plainPrice,.quoteJump{color:#8b4b27;font-weight:550}
+.quoteJump{margin:10px 0 -4px}
+.listService,.list .service{display:none}.list .listService:not(:empty){display:block;font-size:11px;color:var(--green);margin:4px 0}
+.brandingNote{padding:11px 14px;margin:0 0 15px;border:1px solid #e0ddce;border-radius:6px;background:#f6f2e8;display:flex;gap:9px;align-items:center;font-size:13px;color:#535c4e}
+.brandingNote svg{color:var(--rust);width:16px}
+.lineService{color:#365d47}
+.serviceInfo{margin:19px 0;padding:16px 17px;background:var(--sage);border-radius:7px;scroll-margin:12px}
+.serviceInfo .tiny{color:inherit;margin:0;gap:6px}.serviceInfo .tiny svg{width:15px;height:15px}
+.serviceInfo h3{font-size:22px;margin:9px 0 7px}
+.serviceInfo p{font-size:13px;color:#424c40}
+.serviceInfo .basePrice{font-weight:550;margin:9px 0 0}
+.serviceLinks,.serviceMethod,.dealerChecks{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.serviceMethod:not(:empty){margin:0 0 10px}.serviceMethod .learn{font-weight:550}
+.serviceInfo .serviceLinks{margin-top:14px}
+.serviceInfo a{display:inline-flex;text-decoration:underline;text-underline-offset:3px}
+.how{margin-top:8px}
+.dealerTop,.dealerSummary,.guideTop{flex-wrap:wrap}
+.dealerChecks{gap:4px 21px}.dealerChecks label{margin:7px 0}
+.dealerTop{margin-bottom:9px}.dealerSummary{margin:20px 0 4px;color:var(--muted);font-size:13px}
+.dealerItem{margin-top:6px}.dealerItem .serviceAction{font-size:12px;line-height:1.4}
+.directory{margin-top:14px}
+.guideTop{margin-bottom:23px;gap:16px}
+.guideGrid{display:grid;grid-template-columns:clamp(220px,21%,286px) minmax(0,1fr);align-items:start;gap:clamp(22px,3.25vw,54px)}
+.guidePicker{display:none}
+.methodButtons{padding-right:18px;border-right:1px solid var(--line)}
+.methodButtons button{width:100%;padding:0 13px;min-height:45px;justify-content:flex-start;text-align:left;border-radius:6px;gap:13px;margin-bottom:4px;line-height:1.35}
+.methodButtons button span{font:italic 15px var(--serif);color:var(--rust)}
+.methodButtons button svg{margin-left:auto;width:15px;visibility:hidden}
+.methodButtons button:hover{background:var(--sage);text-decoration:none}
+.methodButtons button[aria-pressed=true]{background:var(--pine);color:#fffdf6}
+.methodButtons button[aria-pressed=true] span{color:#e7c799}
+.methodButtons button:is([aria-pressed=true],:hover) svg{visibility:visible}
+.methodHero{background:#fffef9;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(185px,1fr);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.methodHero>div:first-child{padding:clamp(20px,2.3vw,35px);align-self:center}
+.methodHero h2{font-size:clamp(28px,2.65vw,43px);margin:8px 0 12px}
+.methodHero p,.guideSmall p,.stepsGuide dd,.handOff p{line-height:1.61;color:#474f46}
+.methodHero p,.guideSmall p{font-size:15px}
+.swatch{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;min-height:225px;background:#9f622c;padding:20px 0 35px}
+.swatch:before,.swatch:after{content:'';position:absolute;inset:0;pointer-events:none}
+.swatch:before{background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 185 185' width='185' height='185' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23t)' opacity='.73' d='M0 0H185V185H0z'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+.swatch:after{background:linear-gradient(130deg,#fff3,transparent 38%,#1c0c0015 76%,#14090024)}
+.impression{width:clamp(115px,11vw,162px);aspect-ratio:1;position:relative;mix-blend-mode:multiply;transform:rotate(-7deg);filter:sepia(.78)}
+.impression img{height:100%;width:100%;display:block}
+.swatch>span{font-size:10px;letter-spacing:.7px;text-transform:uppercase;position:absolute;bottom:12px;text-align:center;left:0;right:0;color:#fffffff0;z-index:1;text-shadow:0 1px 4px #31211166}
+.amber{background:linear-gradient(90deg,#2b1106,#733008 12%,#ae5a18 27%,#89380d 44%,#5c250e 73%,#391809 87%,#6f391b 94%,#321504)}
+.amber:before{background:linear-gradient(90deg,transparent 7%,#fff2 14%,#fffeeecd 17%,#fff3 20%,transparent 24%,transparent 79%,#ffc58824 88%,transparent 91%);filter:blur(6px);mix-blend-mode:normal}
+.amber .impression,.canvas .impression,.screen .impression,.board .impression{transform:rotate(0);mix-blend-mode:screen;filter:invert(1) sepia(.49) brightness(.94) drop-shadow(1px 1px 1px #ffe1ad46)}
+.walnut,.paint{background:repeating-linear-gradient(3deg,#5f2b1014 0 1px,transparent 2px 6px),repeating-linear-gradient(1deg,#fff2 0 1px,transparent 1px 11px),linear-gradient(8deg,#b77846,#d69862 33%,#b77b51 60%,#d9a771)}
+.swatch.walnut:before,.swatch.paint:before{transform:scaleX(8);mix-blend-mode:multiply;opacity:.68}
+.walnut .impression,.leather .impression{opacity:.7;filter:drop-shadow(2px 2px #fff) sepia(1);transform:rotate(3deg)}
+.paper,.print{background:#e8d9af}
+.print{background:#ece2cf}
+.paper>span,.print>span,.fabric>span,.paint>span,.walnut>span{color:#422913;text-shadow:none}
+.print .impression,.fabric .impression{filter:invert(19%) sepia(26%) saturate(805%) hue-rotate(112deg);transform:rotate(0)}
+.leather{background:linear-gradient(150deg,#97512a,#b56836,#8e441d)}
+.leather .impression{opacity:.53;transform:rotate(-8deg)}
+.leather:before{mix-blend-mode:multiply;opacity:.65}
+.canvas,.screen,.fabric,.patch{background-color:#214638;background-image:repeating-linear-gradient(0deg,#f5eddb1f 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#121d1460 0 1px,transparent 1px 3px)}
+.screen{background-color:#8b3e28}.fabric{background-color:#e6ddc2}
+.canvas .impression:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(128deg,#170d005e 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+.patch{background-color:#353531}.patch .impression{mix-blend-mode:normal;background:#dac295;border-radius:50%;padding:10px;outline:2px dashed #6e572e;outline-offset:-6px;box-shadow:0 4px 9px #10130575}.patch img{mix-blend-mode:multiply}
+.board{background:linear-gradient(35deg,#173931 42%,#305248 42.1%,#153c31 83%,#d3af74 83.1%,#e9d7af 86%,#345047 86.2%)}
+.stepsGuide{margin:12px 0 0}
+.stepsGuide>div{display:grid;grid-template-columns:minmax(120px,22%) minmax(0,1fr);gap:20px;padding:17px 0;border-bottom:1px solid var(--line)}
+.stepsGuide dt{color:var(--pine);font:19px/1.3 var(--serif);letter-spacing:-.4px}
+.stepsGuide dd{margin:0}
+.reference .link{font-size:12px;margin-top:13px;display:inline-flex;color:#5f644f;text-decoration:underline;text-underline-offset:3px}
+.guideSmall .swatch{margin-bottom:20px;border-radius:6px;min-height:204px}.guideSmall .impression{width:135px}
+.guideSmall .stepsGuide>div{display:block}.guideSmall dt{margin-bottom:6px}
+.related{margin:25px 0 14px}
+.related h3{font-size:24px}
+.guideExamples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,188px),1fr));gap:11px}
+.example{background:#fffefa;border:1px solid var(--line);border-radius:7px;text-align:left;justify-content:flex-start;padding:8px;gap:10px}
+.example:hover{text-decoration:none;background:var(--sage)}.example img{width:60px;height:68px;object-fit:contain;mix-blend-mode:multiply;border-radius:4px}
+.example b{display:block;line-height:1.3;font-weight:550;font-size:13px;color:var(--pine)}.example small{font-size:11px;color:var(--muted);display:block;margin-top:3px}
+.example svg{margin-left:auto;width:14px}
+.handOff{margin-top:34px;background:#e9eee4;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;padding:24px 28px;gap:20px 48px}
+.handOff>div:first-child{flex:1 1 390px}
+.handOff h3{font-size:24px;margin-bottom:7px}.handOff .serviceLinks{gap:10px}
+@media(max-width:1110px){.methodButtons{padding-right:12px}.methodButtons button{padding:8px 10px;gap:8px;font-size:13px}.guideExamples .example svg{display:none}.guideExamples .example img{width:46px}.guideExamples{gap:7px;grid-template-columns:repeat(auto-fit,minmax(min(100%,168px),1fr))}}
+@media(max-width:900px) and (min-width:831px){nav{gap:12px}.actions{gap:10px}.brand{font-size:18px}.brand img{width:36px}.actions #bag{padding:8px}.mast{gap:8px}}
+@media(max-width:830px){.methodButtons{display:none}.guideGrid{display:block}.guidePicker{display:flex;justify-content:flex-start;gap:14px;margin-bottom:18px}.guidePicker select{width:auto;flex:1;max-width:340px}.guideTop{margin-bottom:15px}.guideTop h2{font-size:25px}.guideTop .line{font-size:12px}.methodHero p{font-size:14px}.guideExamples .example svg{display:block}.dealerTop{align-items:flex-start;flex-direction:column;gap:4px}}
+@media(max-width:620px){.guideTop h2{display:none}.guideTop .line{width:100%;justify-content:space-between;background:var(--pine);color:#fff;padding:10px 13px;font-size:13px}.methodHero{display:flex;flex-direction:column-reverse}.methodHero .swatch{min-height:145px;padding:14px 0 28px}.methodHero .impression{width:105px}.methodHero .swatch span{font-size:9px;bottom:8px}.stepsGuide>div{display:block;padding-block:14px}.stepsGuide dt{margin-bottom:5px}.stepsGuide{margin-top:3px}.guideExamples{grid-template-columns:1fr;gap:9px}.guideExamples .example img{width:64px;height:58px}.guideExamples .example svg{margin-right:6px}.related h3{font-size:22px}.related{gap:6px}.handOff{padding:20px}.handOff .serviceLinks,.handOff .serviceLinks button{width:100%}.dealerChecks{gap:4px 15px}.dealerChecks label{font-size:13px;gap:7px}.dealerSummary{font-size:12px;gap:5px}.list .listService:not(:empty){font-size:11px}.guidePicker select{max-width:none}.mast nav{gap:4px}.mast nav button{font-size:13px;padding:0 2px}.control select{font-size:14px}}
+@media(max-width:380px){.mast nav button{font-size:12px}.dfoot .solid,.dfoot .line{font-size:12px;padding-inline:6px}.dealerChecks label{gap:5px;font-size:12px}.dealerChecks{gap:12px}.guideTop .line{min-height:42px}}
