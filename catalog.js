@@ -17,7 +17,8 @@ const stock = [
     "id": "c0",
     "room": "Closet",
     "want": 24,
-    "pick": true
+    "pick": true,
+    "unit": "hanger"
   },
   {
     "group": "Throws",
@@ -37,11 +38,13 @@ const stock = [
     "id": "c8",
     "room": "Bedroom",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "throw",
+    "cover": true
   },
   {
     "group": "Coffee cups",
-    "name": "Hand-thrown stoneware mug",
+    "name": "Texas stoneware mug",
     "seller": "Everything Kitchens",
     "price": 9.95,
     "pack": 1,
@@ -57,7 +60,8 @@ const stock = [
     "id": "t10",
     "room": "Bar & table",
     "want": 16,
-    "pick": true
+    "pick": true,
+    "unit": "mug"
   },
   {
     "group": "Valet trays",
@@ -77,7 +81,9 @@ const stock = [
     "id": "x0",
     "room": "Bedroom",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "tray",
+    "cover": true
   },
   {
     "group": "Pens",
@@ -99,15 +105,25 @@ const stock = [
       [
         10,
         8.09
+      ],
+      [
+        25,
+        7.64
+      ],
+      [
+        50,
+        7.19
       ]
     ],
     "room": "Welcome desk",
     "want": 5,
-    "pick": true
+    "pick": true,
+    "unit": "pen",
+    "sample": true
   },
   {
     "group": "Umbrellas",
-    "name": "Wood-crook umbrella",
+    "name": "Black wood-crook umbrella",
     "seller": "Paragon Sports",
     "price": 23,
     "pack": 1,
@@ -123,11 +139,13 @@ const stock = [
     "id": "e7",
     "room": "Entry & porch",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "umbrella",
+    "contain": true
   },
   {
     "group": "Boot jacks",
-    "name": "Leather & wood boot jack",
+    "name": "Leather boot jack kit",
     "seller": "Maker’s Leather Supply",
     "price": 24,
     "pack": 1,
@@ -143,7 +161,9 @@ const stock = [
     "id": "c5",
     "room": "Entry & porch",
     "want": 2,
-    "pick": true
+    "pick": true,
+    "unit": "jack",
+    "sample": true
   },
   {
     "group": "Shower dispensers",
@@ -155,7 +175,7 @@ const stock = [
     "url": "https://www.maisonovo.com/products/wall-mounted-soap-dispenser-amber-bronze",
     "image": "https://www.maisonovo.com/cdn/shop/files/01AmberBronzeWMx3.jpg?v=1763047293&width=2000",
     "method": "UV DTF",
-    "mark": "Leave the stock labels off. Pair the PL seal with a large, readable product name on each bottle.",
+    "mark": "Leave the supplied labels off. Apply a cream seal and large product name instead. Check the tile for a smooth mounting surface.",
     "spec": "3 × 16.9 fl oz · Amber PET · Bronze finish",
     "note": "Use this finish with warm metal fixtures. The bottles lift off their mounts for refills.",
     "evidence": "One Amber Bronze set includes three dispensers and adhesive mounts for $45.",
@@ -163,7 +183,9 @@ const stock = [
     "id": "b0",
     "room": "Bath",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "trio",
+    "cover": true
   },
   {
     "group": "Coasters",
@@ -183,11 +205,14 @@ const stock = [
     "id": "t4",
     "room": "Bar & table",
     "want": 16,
-    "pick": true
+    "pick": true,
+    "unit": "coaster",
+    "cover": true,
+    "alias": "veg tan blanks"
   },
   {
     "group": "Totes",
-    "name": "Navy canvas tote",
+    "name": "Navy-trim canvas tote",
     "seller": "Arjin DTF Transfers",
     "price": 14.99,
     "pack": 1,
@@ -203,7 +228,9 @@ const stock = [
     "id": "v1",
     "room": "Pool & river",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "tote",
+    "contain": true
   },
   {
     "group": "Bottle openers",
@@ -229,7 +256,9 @@ const stock = [
     ],
     "room": "Bar & table",
     "want": 2,
-    "pick": true
+    "pick": true,
+    "unit": "opener",
+    "contain": true
   },
   {
     "group": "Straw hats",
@@ -249,7 +278,9 @@ const stock = [
     "id": "o6",
     "room": "Pool & river",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "hat",
+    "contain": true
   },
   {
     "group": "Bedside carafes",
@@ -269,11 +300,13 @@ const stock = [
     "id": "b10",
     "room": "Bedroom",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "set",
+    "contain": true
   },
   {
     "group": "Postcards",
-    "name": "Ranch photo postcards",
+    "name": "Custom photo postcards",
     "seller": "MOO",
     "price": 24,
     "pack": 25,
@@ -289,7 +322,9 @@ const stock = [
     "id": "d6",
     "room": "Welcome desk",
     "want": 25,
-    "pick": true
+    "pick": true,
+    "unit": "card",
+    "sample": true
   },
   {
     "group": "Luggage racks",
@@ -309,7 +344,9 @@ const stock = [
     "id": "r1",
     "room": "Closet",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "rack",
+    "contain": true
   },
   {
     "group": "Ball markers",
@@ -329,7 +366,8 @@ const stock = [
     "id": "o12",
     "room": "Games & lawn",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "sample": true
   },
   {
     "group": "Boot trays",
@@ -369,7 +407,9 @@ const stock = [
     "id": "t8",
     "room": "Bar & table",
     "want": 50,
-    "pick": true
+    "pick": true,
+    "unit": "napkin",
+    "cover": true
   },
   {
     "group": "Bandanas",
@@ -389,7 +429,8 @@ const stock = [
     "id": "o3",
     "room": "Pool & river",
     "want": 15,
-    "pick": true
+    "pick": true,
+    "unit": "bandana"
   },
   {
     "group": "Robes",
@@ -415,7 +456,8 @@ const stock = [
     ],
     "room": "Bath",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "contain": true
   },
   {
     "group": "Cornhole",
@@ -435,7 +477,9 @@ const stock = [
     "id": "e9",
     "room": "Games & lawn",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "unit": "set",
+    "sample": true
   },
   {
     "group": "Guest directories",
@@ -455,7 +499,9 @@ const stock = [
     "id": "d10",
     "room": "Welcome desk",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "unit": "book",
+    "alias": "menu cover"
   },
   {
     "group": "Makeup towels",
@@ -475,7 +521,9 @@ const stock = [
     "id": "b2",
     "room": "Bath",
     "want": 15,
-    "pick": true
+    "pick": true,
+    "unit": "cloth",
+    "contain": true
   },
   {
     "group": "Glassware",
@@ -495,7 +543,9 @@ const stock = [
     "id": "t14",
     "room": "Bar & table",
     "want": 16,
-    "pick": true
+    "pick": true,
+    "unit": "glass",
+    "cover": true
   },
   {
     "group": "Guest trays",
@@ -515,7 +565,9 @@ const stock = [
     "id": "r2",
     "room": "Bedroom",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "tray",
+    "cover": true
   },
   {
     "group": "Umbrella stands",
@@ -535,7 +587,8 @@ const stock = [
     "id": "e4",
     "room": "Entry & porch",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "contain": true
   },
   {
     "group": "Shoehorns",
@@ -555,7 +608,8 @@ const stock = [
     "id": "c3",
     "room": "Closet",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "contain": true
   },
   {
     "group": "Key tags",
@@ -575,7 +629,9 @@ const stock = [
     "id": "x1",
     "room": "Entry & porch",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "tag",
+    "cover": true
   },
   {
     "group": "Stationery",
@@ -595,7 +651,8 @@ const stock = [
     "id": "d4",
     "room": "Welcome desk",
     "want": 10,
-    "pick": true
+    "pick": true,
+    "unit": "set"
   },
   {
     "group": "Takeaway cups",
@@ -615,7 +672,9 @@ const stock = [
     "id": "t11",
     "room": "Bar & table",
     "want": 100,
-    "pick": true
+    "pick": true,
+    "unit": "set",
+    "cover": true
   },
   {
     "group": "Laundry bags",
@@ -655,7 +714,8 @@ const stock = [
     "id": "e0",
     "room": "Entry & porch",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "contain": true
   },
   {
     "group": "Golf towels",
@@ -675,7 +735,8 @@ const stock = [
     "id": "o10",
     "room": "Games & lawn",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "towel"
   },
   {
     "group": "River bags",
@@ -695,7 +756,10 @@ const stock = [
     "id": "o8",
     "room": "Pool & river",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "bag",
+    "contain": true,
+    "sample": true
   },
   {
     "group": "Slippers",
@@ -715,7 +779,9 @@ const stock = [
     "id": "b7",
     "room": "Bath",
     "want": 15,
-    "pick": true
+    "pick": true,
+    "unit": "pair",
+    "contain": true
   },
   {
     "group": "Bar trays",
@@ -735,7 +801,8 @@ const stock = [
     "id": "t13",
     "room": "Bar & table",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "unit": "tray"
   },
   {
     "group": "Sewing kits",
@@ -755,11 +822,12 @@ const stock = [
     "id": "c12",
     "room": "Bedroom",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "kit"
   },
   {
     "group": "Seed packets",
-    "name": "No. 4 kraft envelopes",
+    "name": "Kraft seed envelopes",
     "seller": "JAM Paper",
     "price": 4,
     "pack": 25,
@@ -775,7 +843,8 @@ const stock = [
     "id": "d8",
     "room": "Welcome desk",
     "want": 15,
-    "pick": true
+    "pick": true,
+    "unit": "envelope"
   },
   {
     "group": "Pump bottles",
@@ -795,7 +864,9 @@ const stock = [
     "id": "b12",
     "room": "Bath",
     "want": 12,
-    "pick": true
+    "pick": true,
+    "unit": "bottle",
+    "contain": true
   },
   {
     "group": "Pickleball paddles",
@@ -815,7 +886,9 @@ const stock = [
     "id": "v3",
     "room": "Games & lawn",
     "want": 2,
-    "pick": true
+    "pick": true,
+    "unit": "set",
+    "sample": true
   },
   {
     "group": "Decks of cards",
@@ -835,7 +908,15 @@ const stock = [
     "id": "g0",
     "room": "Games & lawn",
     "want": 2,
-    "pick": true
+    "pick": true,
+    "unit": "deck",
+    "sample": true,
+    "tiers": [
+      [
+        6,
+        12.45
+      ]
+    ]
   },
   {
     "group": "Table games",
@@ -855,7 +936,9 @@ const stock = [
     "id": "g3",
     "room": "Games & lawn",
     "want": 1,
-    "pick": true
+    "pick": true,
+    "unit": "game",
+    "contain": true
   },
   {
     "group": "Paddle blanks",
@@ -875,7 +958,8 @@ const stock = [
     "id": "v4",
     "room": "Games & lawn",
     "want": 4,
-    "pick": true
+    "pick": true,
+    "unit": "paddle"
   },
   {
     "group": "Hangers",
@@ -895,7 +979,8 @@ const stock = [
     "id": "c1",
     "room": "Closet",
     "want": 24,
-    "pick": false
+    "pick": false,
+    "unit": "hanger"
   },
   {
     "group": "Throws",
@@ -915,7 +1000,9 @@ const stock = [
     "id": "c9",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "throw",
+    "cover": true
   },
   {
     "group": "Coffee cups",
@@ -935,7 +1022,8 @@ const stock = [
     "id": "t12",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "mug"
   },
   {
     "group": "Shower dispensers",
@@ -955,7 +1043,9 @@ const stock = [
     "id": "b1",
     "room": "Bath",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "trio",
+    "cover": true
   },
   {
     "group": "Totes",
@@ -975,7 +1065,9 @@ const stock = [
     "id": "v0",
     "room": "Pool & river",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tote",
+    "contain": true
   },
   {
     "group": "Pens",
@@ -1009,7 +1101,8 @@ const stock = [
     ],
     "room": "Welcome desk",
     "want": 5,
-    "pick": false
+    "pick": false,
+    "unit": "pen"
   },
   {
     "group": "Bottle openers",
@@ -1029,7 +1122,8 @@ const stock = [
     "id": "t1",
     "room": "Bar & table",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "opener"
   },
   {
     "group": "Umbrellas",
@@ -1049,7 +1143,9 @@ const stock = [
     "id": "e8",
     "room": "Entry & porch",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "umbrella",
+    "contain": true
   },
   {
     "group": "Coasters",
@@ -1069,7 +1165,8 @@ const stock = [
     "id": "y0",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "coaster"
   },
   {
     "group": "Guest trays",
@@ -1089,7 +1186,9 @@ const stock = [
     "id": "r4",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tray",
+    "contain": true
   },
   {
     "group": "Guest directories",
@@ -1123,7 +1222,9 @@ const stock = [
     ],
     "room": "Welcome desk",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "unit": "book",
+    "sample": true
   },
   {
     "group": "Pens",
@@ -1157,7 +1258,8 @@ const stock = [
     ],
     "room": "Welcome desk",
     "want": 5,
-    "pick": false
+    "pick": false,
+    "unit": "pen"
   },
   {
     "group": "Throws",
@@ -1177,7 +1279,8 @@ const stock = [
     "id": "c10",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "throw"
   },
   {
     "group": "Bottle openers",
@@ -1204,7 +1307,9 @@ const stock = [
     ],
     "room": "Bar & table",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "opener",
+    "contain": true
   },
   {
     "group": "Golf towels",
@@ -1224,7 +1329,8 @@ const stock = [
     "id": "o11",
     "room": "Games & lawn",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "towel"
   },
   {
     "group": "Makeup towels",
@@ -1244,7 +1350,8 @@ const stock = [
     "id": "b3",
     "room": "Bath",
     "want": 15,
-    "pick": false
+    "pick": false,
+    "unit": "cloth"
   },
   {
     "group": "Valet trays",
@@ -1264,7 +1371,10 @@ const stock = [
     "id": "b5",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tray",
+    "cover": true,
+    "sample": true
   },
   {
     "group": "Slippers",
@@ -1284,7 +1394,8 @@ const stock = [
     "id": "b8",
     "room": "Bath",
     "want": 15,
-    "pick": false
+    "pick": false,
+    "unit": "pair"
   },
   {
     "group": "Bedside carafes",
@@ -1304,7 +1415,9 @@ const stock = [
     "id": "b11",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "set",
+    "contain": true
   },
   {
     "group": "Hangers",
@@ -1324,7 +1437,8 @@ const stock = [
     "id": "c2",
     "room": "Closet",
     "want": 24,
-    "pick": false
+    "pick": false,
+    "unit": "hanger"
   },
   {
     "group": "Shoehorns",
@@ -1348,23 +1462,25 @@ const stock = [
   },
   {
     "group": "Boot jacks",
-    "name": "Custom cherry boot jack",
-    "seller": "Ryan’s Woodworking",
-    "price": 55.95,
+    "name": "Engraved cherry boot jack",
+    "seller": "Don Orrell Stirrups",
+    "price": 34.99,
     "pack": 1,
     "min": 1,
-    "url": "https://www.ryanswoodworking.com/products/custom-cherry-wood-boot-jacks-handmade-in-texas-rodeo-gifts-great-for-graduation-gifts-corporate-gifts-blue-collar-bulk-gift-giving",
-    "image": "https://www.ryanswoodworking.com/cdn/shop/files/blank-s22.png?v=1791955874&width=800",
+    "url": "https://www.donorrellstirrups.com/products/engravable-boot-jack",
+    "image": "assets/img/bootjack-donorrell.jpg",
     "method": "Supplier",
-    "mark": "Choose Front Logo Only. Send the ranch seal for a single engraving on the top face.",
+    "mark": "Select Your design and upload the ranch seal. Leave the optional text blank.",
     "spec": "15 × 5¼ in · Oiled cherry · Rounded edges",
-    "note": "The Houston shop handles the engraving. This is the finished option for the main entry.",
-    "evidence": "The front-only option starts at $55.95 for one jack. The shop lists this style in stock in its boot jack collection.",
-    "tx": true,
+    "note": "An oiled cherry alternative to the Waco kit. The maker quotes one to two weeks for production.",
+    "evidence": "One made-to-order jack costs $34.99. The engraving is included. The stock photo shows a sample commission.",
+    "tx": false,
     "id": "c6",
     "room": "Entry & porch",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "jack",
+    "sample": true
   },
   {
     "group": "Sewing kits",
@@ -1384,7 +1500,8 @@ const stock = [
     "id": "c11",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "kit"
   },
   {
     "group": "Totes",
@@ -1404,7 +1521,8 @@ const stock = [
     "id": "o2",
     "room": "Pool & river",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tote"
   },
   {
     "group": "Bandanas",
@@ -1424,7 +1542,8 @@ const stock = [
     "id": "o4",
     "room": "Pool & river",
     "want": 15,
-    "pick": false
+    "pick": false,
+    "unit": "bandana"
   },
   {
     "group": "Bandanas",
@@ -1444,7 +1563,9 @@ const stock = [
     "id": "o5",
     "room": "Pool & river",
     "want": 15,
-    "pick": false
+    "pick": false,
+    "unit": "bandana",
+    "sample": true
   },
   {
     "group": "Straw hats",
@@ -1464,7 +1585,9 @@ const stock = [
     "id": "o7",
     "room": "Pool & river",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "hat",
+    "cover": true
   },
   {
     "group": "River bags",
@@ -1484,7 +1607,9 @@ const stock = [
     "id": "o9",
     "room": "Pool & river",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "bag",
+    "sample": true
   },
   {
     "group": "Pickleball paddles",
@@ -1496,7 +1621,7 @@ const stock = [
     "url": "https://www.minisportsballs.com/product/UMSB-WPBS/Pickleball-Sets%2C-Wooden-Blank.html",
     "image": "https://www.minisportsballs.com/assets/Image/Product/detailsbig/CMSB-WPBS-BlankSet.jpg",
     "method": "Laser",
-    "mark": "Engrave the ranch mark low on the neck of each paddle, clear of the hitting area.",
+    "mark": "Order in groups of ten sets for the listed rate. Engrave a small monogram above the grip.",
     "spec": "2 wood paddles · 1 ball · Mesh bag",
     "note": "Two sets cover a doubles game. The ten-set minimum makes sense for group tournaments and replacement stock.",
     "evidence": "The base order of ten sets at $11.95 per set includes 20 paddles and ten balls.",
@@ -1504,7 +1629,8 @@ const stock = [
     "id": "o13",
     "room": "Games & lawn",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "set"
   },
   {
     "group": "Pens",
@@ -1538,7 +1664,8 @@ const stock = [
     ],
     "room": "Welcome desk",
     "want": 5,
-    "pick": false
+    "pick": false,
+    "unit": "pen"
   },
   {
     "group": "Stationery",
@@ -1558,7 +1685,8 @@ const stock = [
     "id": "d5",
     "room": "Welcome desk",
     "want": 10,
-    "pick": false
+    "pick": false,
+    "unit": "set"
   },
   {
     "group": "Postcards",
@@ -1578,27 +1706,8 @@ const stock = [
     "id": "d7",
     "room": "Welcome desk",
     "want": 25,
-    "pick": false
-  },
-  {
-    "group": "Seed packets",
-    "name": "Folded-corner seed packets",
-    "seller": "Native Plants Unlimited",
-    "price": 3.49,
-    "pack": 10,
-    "min": 1,
-    "url": "https://nativeplantsunlimitedshop.com/collections/supplies/products/empty-seed-packets",
-    "image": "https://nativeplantsunlimitedshop.com/cdn/shop/files/4593D92B-7074-4E3E-B9D6-FF5941730881_700x700.jpg?v=1700070927",
-    "method": "Stamp",
-    "mark": "Stamp the paper flat before filling. Add the species and sowing directions on the back.",
-    "spec": "Paper · Reinforced flap corners · Resealable strip",
-    "note": "The extra folds help contain fine seeds. Start with ten favors and order separately from the nursery’s plant preorders.",
-    "evidence": "The empty envelopes ship in packs of ten for $3.49. The quantity selector permits one pack.",
-    "tx": false,
-    "id": "d9",
-    "room": "Welcome desk",
-    "want": 15,
-    "pick": false
+    "pick": false,
+    "unit": "card"
   },
   {
     "group": "Guest directories",
@@ -1618,7 +1727,9 @@ const stock = [
     "id": "d12",
     "room": "Welcome desk",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "unit": "book",
+    "sample": true
   },
   {
     "group": "Doormats",
@@ -1638,7 +1749,8 @@ const stock = [
     "id": "e1",
     "room": "Entry & porch",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "sample": true
   },
   {
     "group": "Boot trays",
@@ -1698,7 +1810,8 @@ const stock = [
     "id": "e10",
     "room": "Games & lawn",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "unit": "set"
   },
   {
     "group": "Bottle openers",
@@ -1710,7 +1823,7 @@ const stock = [
     "url": "https://www.webstaurantstore.com/acopa-flex-waiters-corkscrew-with-dark-wood-handle/553FLWCSBW.html",
     "image": "https://cdnimg.webstaurantstore.com/images/products/large/610375/2201155.jpg",
     "method": "Laser",
-    "mark": "Engrave a small PL on the dark wood side, clear of the hardware.",
+    "mark": "Order the dark wood option in multiples of six. Engrave the side clear of the lever.",
     "spec": "Dark wood · Two-step lever · Cap lifter",
     "note": "The double lever helps with longer corks. Buy this version if you have a use for six.",
     "evidence": "The seller requires six at $6.39 each because of manufacturer packaging.",
@@ -1718,7 +1831,9 @@ const stock = [
     "id": "t3",
     "room": "Bar & table",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "opener",
+    "contain": true
   },
   {
     "group": "Coasters",
@@ -1738,7 +1853,9 @@ const stock = [
     "id": "t5",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "coaster",
+    "contain": true
   },
   {
     "group": "Coasters",
@@ -1758,7 +1875,9 @@ const stock = [
     "id": "t6",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "coaster",
+    "cover": true
   },
   {
     "group": "Coasters",
@@ -1778,7 +1897,9 @@ const stock = [
     "id": "t7",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "coaster",
+    "cover": true
   },
   {
     "group": "Cocktail napkins",
@@ -1798,7 +1919,9 @@ const stock = [
     "id": "t9",
     "room": "Bar & table",
     "want": 50,
-    "pick": false
+    "pick": false,
+    "unit": "napkin",
+    "cover": true
   },
   {
     "group": "Glassware",
@@ -1818,7 +1941,9 @@ const stock = [
     "id": "t15",
     "room": "Bar & table",
     "want": 16,
-    "pick": false
+    "pick": false,
+    "unit": "glass",
+    "contain": true
   },
   {
     "group": "Totes",
@@ -1838,7 +1963,9 @@ const stock = [
     "id": "v2",
     "room": "Pool & river",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tote",
+    "contain": true
   },
   {
     "group": "Luggage racks",
@@ -1858,7 +1985,9 @@ const stock = [
     "id": "r0",
     "room": "Closet",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "rack",
+    "contain": true
   },
   {
     "group": "Guest trays",
@@ -1878,7 +2007,8 @@ const stock = [
     "id": "r3",
     "room": "Bedroom",
     "want": 4,
-    "pick": false
+    "pick": false,
+    "unit": "tray"
   },
   {
     "group": "Decks of cards",
@@ -1898,7 +2028,15 @@ const stock = [
     "id": "g1",
     "room": "Games & lawn",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "deck",
+    "sample": true,
+    "tiers": [
+      [
+        6,
+        12.95
+      ]
+    ]
   },
   {
     "group": "Decks of cards",
@@ -1918,7 +2056,10 @@ const stock = [
     "id": "g2",
     "room": "Games & lawn",
     "want": 2,
-    "pick": false
+    "pick": false,
+    "unit": "deck",
+    "cover": true,
+    "sample": true
   },
   {
     "group": "Table games",
@@ -1938,7 +2079,9 @@ const stock = [
     "id": "g4",
     "room": "Games & lawn",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "unit": "game",
+    "contain": true
   },
   {
     "group": "Table games",
@@ -1958,6 +2101,8 @@ const stock = [
     "id": "g5",
     "room": "Games & lawn",
     "want": 1,
-    "pick": false
+    "pick": false,
+    "unit": "game",
+    "cover": true
   }
 ];
